@@ -1,0 +1,1048 @@
+{
+ "CheckedOn": "2026-12-26",
+ "Countries": {
+  "AD": {
+   "Rate": 4.5,
+   "Kind": "VAT"
+  },
+  "AE": {
+   "Rate": 5,
+   "Kind": "VAT"
+  },
+  "AG": {
+   "Rate": 17,
+   "Kind": "SalesTax"
+  },
+  "AL": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "AM": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "AO": {
+   "Rate": 14,
+   "Kind": "VAT"
+  },
+  "AR": {
+   "Rate": 21,
+   "Kind": "VAT"
+  },
+  "AT": {
+   "Rate": 20,
+   "Kind": "VAT",
+   "Regions": [
+    {
+     "Code": "JM",
+     "Name": "Jungholz, Mittelberg",
+     "Rate": 19.0
+    }
+   ]
+  },
+  "AU": {
+   "Rate": 10,
+   "Kind": "GST"
+  },
+  "AZ": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "BA": {
+   "Rate": 17,
+   "Kind": "VAT"
+  },
+  "BB": {
+   "Rate": 17.5,
+   "Kind": "VAT"
+  },
+  "BD": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "BE": {
+   "Rate": 21,
+   "Kind": "VAT"
+  },
+  "BF": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "BG": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "BH": {
+   "Rate": 10,
+   "Kind": "VAT"
+  },
+  "BI": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "BJ": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "BM": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "BN": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "BO": {
+   "Rate": 13,
+   "Kind": "VAT"
+  },
+  "BR": {
+   "Rate": 18,
+   "Kind": "ICMS",
+   "Regions": [
+    {
+     "Code": "AC",
+     "Name": "Acre",
+     "Rate": 19.0
+    },
+    {
+     "Code": "AL",
+     "Name": "Alagoas",
+     "Rate": 20.5
+    },
+    {
+     "Code": "AP",
+     "Name": "Amapá",
+     "Rate": 18.0
+    },
+    {
+     "Code": "AM",
+     "Name": "Amazonas",
+     "Rate": 20.0
+    },
+    {
+     "Code": "BA",
+     "Name": "Bahia",
+     "Rate": 20.5
+    },
+    {
+     "Code": "CE",
+     "Name": "Ceará",
+     "Rate": 20.0
+    },
+    {
+     "Code": "DF",
+     "Name": "Distrito Federal",
+     "Rate": 20.0
+    },
+    {
+     "Code": "ES",
+     "Name": "Espírito Santo",
+     "Rate": 17.0
+    },
+    {
+     "Code": "GO",
+     "Name": "Goiás",
+     "Rate": 19.0
+    },
+    {
+     "Code": "MA",
+     "Name": "Maranhão",
+     "Rate": 23.0
+    },
+    {
+     "Code": "MT",
+     "Name": "Mato Grosso",
+     "Rate": 17.0
+    },
+    {
+     "Code": "MS",
+     "Name": "Mato Grosso do Sul",
+     "Rate": 17.0
+    },
+    {
+     "Code": "MG",
+     "Name": "Minas Gerais",
+     "Rate": 18.0
+    },
+    {
+     "Code": "PA",
+     "Name": "Pará",
+     "Rate": 19.0
+    },
+    {
+     "Code": "PB",
+     "Name": "Paraíba",
+     "Rate": 20.0
+    },
+    {
+     "Code": "PR",
+     "Name": "Paraná",
+     "Rate": 19.5
+    },
+    {
+     "Code": "PE",
+     "Name": "Pernambuco",
+     "Rate": 20.5
+    },
+    {
+     "Code": "PI",
+     "Name": "Piauí",
+     "Rate": 22.5
+    },
+    {
+     "Code": "RJ",
+     "Name": "Rio de Janeiro",
+     "Rate": 22.0
+    },
+    {
+     "Code": "RN",
+     "Name": "Rio Grande do Norte",
+     "Rate": 20.0
+    },
+    {
+     "Code": "RS",
+     "Name": "Rio Grande do Sul",
+     "Rate": 17.0
+    },
+    {
+     "Code": "RO",
+     "Name": "Rondônia",
+     "Rate": 19.5
+    },
+    {
+     "Code": "RR",
+     "Name": "Roraima",
+     "Rate": 20.0
+    },
+    {
+     "Code": "SC",
+     "Name": "Santa Catarina",
+     "Rate": 17.0
+    },
+    {
+     "Code": "SP",
+     "Name": "São Paulo",
+     "Rate": 18.0
+    },
+    {
+     "Code": "SE",
+     "Name": "Sergipe",
+     "Rate": 19.0
+    },
+    {
+     "Code": "TO",
+     "Name": "Tocantins",
+     "Rate": 20.0
+    }
+   ]
+  },
+  "BS": {
+   "Rate": 10,
+   "Kind": "VAT"
+  },
+  "BT": {
+   "Rate": 5,
+   "Kind": "SalesTax"
+  },
+  "BW": {
+   "Rate": 14,
+   "Kind": "VAT"
+  },
+  "BY": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "BZ": {
+   "Rate": 12.5,
+   "Kind": "SalesTax"
+  },
+  "CA": {
+   "Rate": 5,
+   "Kind": "GST",
+   "Regions": [
+    {
+     "Code": "AB",
+     "Name": "Alberta",
+     "Rate": 5.0
+    },
+    {
+     "Code": "BC",
+     "Name": "British Columbia",
+     "Rate": 12.0
+    },
+    {
+     "Code": "MB",
+     "Name": "Manitoba",
+     "Rate": 12.0
+    },
+    {
+     "Code": "NB",
+     "Name": "New Brunswick",
+     "Rate": 15.0
+    },
+    {
+     "Code": "NL",
+     "Name": "Newfoundland and Labrador",
+     "Rate": 15.0
+    },
+    {
+     "Code": "NS",
+     "Name": "Nova Scotia",
+     "Rate": 14.0
+    },
+    {
+     "Code": "NT",
+     "Name": "Northwest Territories",
+     "Rate": 5.0
+    },
+    {
+     "Code": "NU",
+     "Name": "Nunavut",
+     "Rate": 5.0
+    },
+    {
+     "Code": "ON",
+     "Name": "Ontario",
+     "Rate": 13.0
+    },
+    {
+     "Code": "PE",
+     "Name": "Prince Edward Island",
+     "Rate": 15.0
+    },
+    {
+     "Code": "QC",
+     "Name": "Québec",
+     "Rate": 14.975
+    },
+    {
+     "Code": "SK",
+     "Name": "Saskatchewan",
+     "Rate": 11.0
+    },
+    {
+     "Code": "YT",
+     "Name": "Yukon",
+     "Rate": 5.0
+    }
+   ]
+  },
+  "CD": {
+   "Rate": 16,
+   "Kind": "VAT"
+  },
+  "CF": {
+   "Rate": 19,
+   "Kind": "VAT"
+  },
+  "CG": {
+   "Rate": 18.9,
+   "Kind": "VAT"
+  },
+  "CH": {
+   "Rate": 8.1,
+   "Kind": "VAT"
+  },
+  "CI": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "CL": {
+   "Rate": 19,
+   "Kind": "VAT"
+  },
+  "CM": {
+   "Rate": 19.25,
+   "Kind": "VAT"
+  },
+  "CN": {
+   "Rate": 13,
+   "Kind": "VAT"
+  },
+  "CO": {
+   "Rate": 19,
+   "Kind": "VAT"
+  },
+  "CR": {
+   "Rate": 13,
+   "Kind": "VAT"
+  },
+  "CV": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "CY": {
+   "Rate": 19,
+   "Kind": "VAT"
+  },
+  "CZ": {
+   "Rate": 21,
+   "Kind": "VAT"
+  },
+  "DE": {
+   "Rate": 19,
+   "Kind": "VAT",
+   "Regions": [
+    {
+     "Code": "BU",
+     "Name": "Büsingen am Hochrhein",
+     "Rate": 0.0
+    },
+    {
+     "Code": "HE",
+     "Name": "Helgoland",
+     "Rate": 0.0
+    }
+   ]
+  },
+  "DJ": {
+   "Rate": 7,
+   "Kind": "VAT"
+  },
+  "DK": {
+   "Rate": 25,
+   "Kind": "VAT"
+  },
+  "DM": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "DO": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "DZ": {
+   "Rate": 19,
+   "Kind": "VAT"
+  },
+  "EC": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "EE": {
+   "Rate": 24,
+   "Kind": "VAT"
+  },
+  "EG": {
+   "Rate": 14,
+   "Kind": "VAT"
+  },
+  "ER": {
+   "Rate": 5,
+   "Kind": "VAT"
+  },
+  "ES": {
+   "Rate": 21,
+   "Kind": "VAT",
+   "Regions": [
+    {
+     "Code": "CN",
+     "Name": "Canarias (IGIC)",
+     "Rate": 7.0
+    },
+    {
+     "Code": "CE",
+     "Name": "Ceuta",
+     "Rate": 0.0
+    },
+    {
+     "Code": "ML",
+     "Name": "Melilla",
+     "Rate": 0.0
+    }
+   ]
+  },
+  "ET": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "FI": {
+   "Rate": 25.5,
+   "Kind": "VAT"
+  },
+  "FJ": {
+   "Rate": 12.5,
+   "Kind": "VAT"
+  },
+  "FO": {
+   "Rate": 25,
+   "Kind": "VAT"
+  },
+  "FR": {
+   "Rate": 20,
+   "Kind": "VAT",
+   "Regions": [
+    {
+     "Code": "GP",
+     "Name": "Guadeloupe",
+     "Rate": 8.5
+    },
+    {
+     "Code": "MQ",
+     "Name": "Martinique",
+     "Rate": 8.5
+    },
+    {
+     "Code": "RE",
+     "Name": "La Réunion",
+     "Rate": 8.5
+    },
+    {
+     "Code": "GF",
+     "Name": "Guyane",
+     "Rate": 0.0
+    },
+    {
+     "Code": "YT",
+     "Name": "Mayotte",
+     "Rate": 0.0
+    }
+   ]
+  },
+  "GA": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "GB": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "GD": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "GE": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "GG": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "GH": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "GI": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "GL": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "GM": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "GN": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "GQ": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "GR": {
+   "Rate": 24,
+   "Kind": "VAT"
+  },
+  "GT": {
+   "Rate": 12,
+   "Kind": "VAT"
+  },
+  "GW": {
+   "Rate": 19,
+   "Kind": "VAT"
+  },
+  "GY": {
+   "Rate": 14,
+   "Kind": "VAT"
+  },
+  "HK": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "HN": {
+   "Rate": 15,
+   "Kind": "SalesTax"
+  },
+  "HR": {
+   "Rate": 25,
+   "Kind": "VAT"
+  },
+  "HU": {
+   "Rate": 27,
+   "Kind": "VAT"
+  },
+  "ID": {
+   "Rate": 11,
+   "Kind": "VAT"
+  },
+  "IE": {
+   "Rate": 23,
+   "Kind": "VAT"
+  },
+  "IL": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "IM": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "IN": {
+   "Rate": 18,
+   "Kind": "GST"
+  },
+  "IQ": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "IS": {
+   "Rate": 24,
+   "Kind": "VAT"
+  },
+  "IT": {
+   "Rate": 22,
+   "Kind": "VAT",
+   "Regions": [
+    {
+     "Code": "LV",
+     "Name": "Livigno",
+     "Rate": 0.0
+    },
+    {
+     "Code": "CI",
+     "Name": "Campione d'Italia",
+     "Rate": 0.0
+    }
+   ]
+  },
+  "JE": {
+   "Rate": 5,
+   "Kind": "GST"
+  },
+  "JM": {
+   "Rate": 15,
+   "Kind": "SalesTax"
+  },
+  "JO": {
+   "Rate": 16,
+   "Kind": "SalesTax"
+  },
+  "JP": {
+   "Rate": 10,
+   "Kind": "SalesTax"
+  },
+  "KE": {
+   "Rate": 16,
+   "Kind": "VAT"
+  },
+  "KH": {
+   "Rate": 10,
+   "Kind": "VAT"
+  },
+  "KI": {
+   "Rate": 12.5,
+   "Kind": "VAT"
+  },
+  "KN": {
+   "Rate": 17,
+   "Kind": "VAT"
+  },
+  "KR": {
+   "Rate": 10,
+   "Kind": "VAT"
+  },
+  "KW": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "KY": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "KZ": {
+   "Rate": 16,
+   "Kind": "VAT"
+  },
+  "LA": {
+   "Rate": 10,
+   "Kind": "VAT"
+  },
+  "LB": {
+   "Rate": 11,
+   "Kind": "VAT"
+  },
+  "LC": {
+   "Rate": 12.5,
+   "Kind": "VAT"
+  },
+  "LI": {
+   "Rate": 8.1,
+   "Kind": "VAT"
+  },
+  "LK": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "LS": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "LT": {
+   "Rate": 21,
+   "Kind": "VAT"
+  },
+  "LU": {
+   "Rate": 17,
+   "Kind": "VAT"
+  },
+  "LV": {
+   "Rate": 21,
+   "Kind": "VAT"
+  },
+  "LY": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "MA": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "MC": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "MD": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "ME": {
+   "Rate": 21,
+   "Kind": "VAT"
+  },
+  "MG": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "MK": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "ML": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "MM": {
+   "Rate": 5,
+   "Kind": "SalesTax"
+  },
+  "MN": {
+   "Rate": 10,
+   "Kind": "VAT"
+  },
+  "MO": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "MR": {
+   "Rate": 16,
+   "Kind": "VAT"
+  },
+  "MT": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "MU": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "MV": {
+   "Rate": 8,
+   "Kind": "GST"
+  },
+  "MW": {
+   "Rate": 17.5,
+   "Kind": "VAT"
+  },
+  "MX": {
+   "Rate": 16,
+   "Kind": "VAT"
+  },
+  "MY": {
+   "Rate": 10,
+   "Kind": "SalesTax"
+  },
+  "MZ": {
+   "Rate": 16,
+   "Kind": "VAT"
+  },
+  "NA": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "NE": {
+   "Rate": 19,
+   "Kind": "VAT"
+  },
+  "NG": {
+   "Rate": 7.5,
+   "Kind": "VAT"
+  },
+  "NI": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "NL": {
+   "Rate": 21,
+   "Kind": "VAT"
+  },
+  "NO": {
+   "Rate": 25,
+   "Kind": "VAT"
+  },
+  "NP": {
+   "Rate": 13,
+   "Kind": "VAT"
+  },
+  "NR": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "NZ": {
+   "Rate": 15,
+   "Kind": "GST"
+  },
+  "OM": {
+   "Rate": 5,
+   "Kind": "VAT"
+  },
+  "PA": {
+   "Rate": 7,
+   "Kind": "VAT"
+  },
+  "PE": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "PG": {
+   "Rate": 10,
+   "Kind": "GST"
+  },
+  "PH": {
+   "Rate": 12,
+   "Kind": "VAT"
+  },
+  "PK": {
+   "Rate": 18,
+   "Kind": "SalesTax"
+  },
+  "PL": {
+   "Rate": 23,
+   "Kind": "VAT"
+  },
+  "PR": {
+   "Rate": 11.5,
+   "Kind": "SalesTax"
+  },
+  "PS": {
+   "Rate": 16,
+   "Kind": "VAT"
+  },
+  "PT": {
+   "Rate": 23,
+   "Kind": "VAT",
+   "Regions": [
+    {
+     "Code": "20",
+     "Name": "Açores",
+     "Rate": 18.0
+    },
+    {
+     "Code": "30",
+     "Name": "Madeira",
+     "Rate": 22.0
+    }
+   ]
+  },
+  "PY": {
+   "Rate": 10,
+   "Kind": "VAT"
+  },
+  "QA": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "RO": {
+   "Rate": 21,
+   "Kind": "VAT"
+  },
+  "RS": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "RU": {
+   "Rate": 22,
+   "Kind": "VAT"
+  },
+  "RW": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "SA": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "SC": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "SD": {
+   "Rate": 17,
+   "Kind": "VAT"
+  },
+  "SE": {
+   "Rate": 25,
+   "Kind": "VAT"
+  },
+  "SG": {
+   "Rate": 9,
+   "Kind": "GST"
+  },
+  "SI": {
+   "Rate": 22,
+   "Kind": "VAT"
+  },
+  "SK": {
+   "Rate": 23,
+   "Kind": "VAT"
+  },
+  "SL": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "SN": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "SR": {
+   "Rate": 10,
+   "Kind": "VAT"
+  },
+  "ST": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "SV": {
+   "Rate": 13,
+   "Kind": "VAT"
+  },
+  "SZ": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "TD": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "TG": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "TH": {
+   "Rate": 7,
+   "Kind": "VAT"
+  },
+  "TJ": {
+   "Rate": 13,
+   "Kind": "VAT"
+  },
+  "TN": {
+   "Rate": 19,
+   "Kind": "VAT"
+  },
+  "TO": {
+   "Rate": 15,
+   "Kind": "SalesTax"
+  },
+  "TR": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "TT": {
+   "Rate": 12.5,
+   "Kind": "VAT"
+  },
+  "TW": {
+   "Rate": 5,
+   "Kind": "VAT"
+  },
+  "TZ": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "UA": {
+   "Rate": 20,
+   "Kind": "VAT"
+  },
+  "UG": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "US": {
+   "Rate": 7.53,
+   "Kind": "SalesTax"
+  },
+  "UY": {
+   "Rate": 22,
+   "Kind": "VAT"
+  },
+  "UZ": {
+   "Rate": 12,
+   "Kind": "VAT"
+  },
+  "VC": {
+   "Rate": 16,
+   "Kind": "VAT"
+  },
+  "VE": {
+   "Rate": 16,
+   "Kind": "VAT"
+  },
+  "VG": {
+   "Rate": 0,
+   "Kind": "VAT"
+  },
+  "VN": {
+   "Rate": 10,
+   "Kind": "VAT"
+  },
+  "VU": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "WS": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "XK": {
+   "Rate": 18,
+   "Kind": "VAT"
+  },
+  "ZA": {
+   "Rate": 15,
+   "Kind": "VAT"
+  },
+  "ZM": {
+   "Rate": 16,
+   "Kind": "VAT"
+  },
+  "ZW": {
+   "Rate": 15.5,
+   "Kind": "VAT"
+  }
+ }
+}

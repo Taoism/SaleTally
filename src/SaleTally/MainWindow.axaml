@@ -1,0 +1,136 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:core="using:SaleTally.Core"
+        x:Class="SaleTally.MainWindow"
+        Title="SaleTally" Icon="avares://SaleTally/Assets/saletally.ico"
+        Width="1060" Height="800" MinWidth="820" MinHeight="560">
+  <DockPanel Margin="22,16,22,18">
+
+    <Grid DockPanel.Dock="Top" ColumnDefinitions="Auto,*,Auto,Auto" Margin="0,0,0,14">
+      <Image Source="avares://SaleTally/Assets/saletally.png" Width="44" Height="44" />
+      <StackPanel Grid.Column="1" Margin="12,0" VerticalAlignment="Center">
+        <TextBlock Classes="title" Text="What will I make on eBay?" />
+        <TextBlock x:Name="StatusText" Classes="hint" />
+      </StackPanel>
+      <Button x:Name="StartOverButton" Grid.Column="2" Content="Start over" Margin="0,0,8,0" />
+      <Button x:Name="SettingsButton" Grid.Column="3" Content="Settings" />
+    </Grid>
+
+    <Border x:Name="FeeBanner" DockPanel.Dock="Top" Classes="notice" Margin="0,0,0,14" IsVisible="False">
+      <Grid ColumnDefinitions="*,Auto">
+        <TextBlock x:Name="FeeBannerText" VerticalAlignment="Center" />
+        <Button x:Name="CheckFeesButton" Grid.Column="1" Classes="main" Content="Check now" Margin="12,0,0,0" />
+      </Grid>
+    </Border>
+
+    <Grid ColumnDefinitions="*,18,*">
+      <Border Classes="card" Padding="0">
+        <ScrollViewer>
+          <StackPanel Margin="22" Spacing="16">
+            <StackPanel>
+              <TextBlock Classes="label" Text="What are you selling?" />
+              <AutoCompleteBox x:Name="CategoryBox" AutomationProperties.Name="What are you selling?"
+                               PlaceholderText="Type a word, like purse or cookbook" MinimumPrefixLength="2"
+                               FilterMode="None" MaxDropDownHeight="380">
+                <AutoCompleteBox.ItemTemplate>
+                  <DataTemplate x:DataType="core:Category">
+                    <StackPanel Margin="0,3">
+                      <TextBlock Text="{Binding Name}" FontWeight="SemiBold" />
+                      <TextBlock Classes="hint" Text="{Binding Parent}" />
+                    </StackPanel>
+                  </DataTemplate>
+                </AutoCompleteBox.ItemTemplate>
+              </AutoCompleteBox>
+              <TextBlock x:Name="CategoryHint" Classes="hint" Margin="0,5,0,0" />
+            </StackPanel>
+
+            <StackPanel>
+              <TextBlock Classes="label" Text="Selling price" />
+              <TextBox x:Name="PriceBox" PlaceholderText="0.00" AutomationProperties.Name="Selling price">
+                <TextBox.InnerLeftContent><TextBlock x:Name="PriceUnit" Classes="unit" Margin="10,0,0,0" /></TextBox.InnerLeftContent>
+              </TextBox>
+            </StackPanel>
+
+            <Grid ColumnDefinitions="*,14,*">
+              <StackPanel>
+                <TextBlock Classes="label" Text="Shipping the buyer pays" />
+                <TextBox x:Name="ShippingChargedBox" PlaceholderText="0.00 if free" AutomationProperties.Name="Shipping the buyer pays">
+                  <TextBox.InnerLeftContent><TextBlock x:Name="ShippingChargedUnit" Classes="unit" Margin="10,0,0,0" /></TextBox.InnerLeftContent>
+                </TextBox>
+              </StackPanel>
+              <StackPanel Grid.Column="2">
+                <TextBlock Classes="label" Text="Shipping costs you" />
+                <TextBox x:Name="ShippingCostBox" PlaceholderText="0.00" AutomationProperties.Name="Shipping costs you">
+                  <TextBox.InnerLeftContent><TextBlock x:Name="ShippingCostUnit" Classes="unit" Margin="10,0,0,0" /></TextBox.InnerLeftContent>
+                </TextBox>
+              </StackPanel>
+            </Grid>
+
+            <StackPanel>
+              <Grid ColumnDefinitions="*,14,*">
+                <StackPanel VerticalAlignment="Bottom">
+                  <TextBlock Classes="label" Text="Buyer's country" />
+                  <ComboBox x:Name="CountryBox" HorizontalAlignment="Stretch" MinHeight="42" MaxDropDownHeight="380"
+                            AutomationProperties.Name="Buyer's country" />
+                </StackPanel>
+                <StackPanel x:Name="ZipPanel" Grid.Column="2" VerticalAlignment="Bottom">
+                  <TextBlock Classes="label" Text="Buyer's ZIP code" />
+                  <TextBox x:Name="ZipBox" PlaceholderText="Empty if you don't know" MaxLength="10"
+                           AutomationProperties.Name="Buyer's ZIP code" />
+                </StackPanel>
+                <StackPanel x:Name="RegionPanel" Grid.Column="2" VerticalAlignment="Bottom" IsVisible="False">
+                  <TextBlock Classes="label" Text="Buyer's state, province or region" />
+                  <ComboBox x:Name="RegionBox" HorizontalAlignment="Stretch" MinHeight="42" MaxDropDownHeight="380"
+                            AutomationProperties.Name="Buyer's state, province or region" />
+                </StackPanel>
+              </Grid>
+              <TextBlock x:Name="ZipHint" Classes="hint" Margin="0,5,0,0" />
+            </StackPanel>
+
+            <Expander x:Name="MoreOptions" Header="More options" HorizontalAlignment="Stretch">
+              <StackPanel Spacing="8">
+                <StackPanel>
+                  <TextBlock Classes="label" Text="Promoted listing ad rate" />
+                  <TextBox x:Name="AdBox" PlaceholderText="0" AutomationProperties.Name="Promoted listing ad rate">
+                    <TextBox.InnerRightContent><TextBlock Classes="unit" Text="%" Margin="0,0,12,0" /></TextBox.InnerRightContent>
+                  </TextBox>
+                </StackPanel>
+                <StackPanel>
+                  <TextBlock Classes="label" Text="eBay's percentage, if eBay shows you a different one" />
+                  <TextBox x:Name="OwnFeeBox" AutomationProperties.Name="eBay's percentage, if eBay shows you a different one">
+                    <TextBox.InnerRightContent><TextBlock Classes="unit" Text="%" Margin="0,0,12,0" /></TextBox.InnerRightContent>
+                  </TextBox>
+                </StackPanel>
+                <CheckBox x:Name="FreeListingsUsed" Content="I used up my free listings this month" />
+                <CheckBox x:Name="BelowStandard" Content="My seller level is Below Standard" />
+              </StackPanel>
+            </Expander>
+          </StackPanel>
+        </ScrollViewer>
+      </Border>
+
+      <Border Grid.Column="2" Classes="card" Padding="0">
+        <ScrollViewer>
+          <Panel Margin="22">
+            <StackPanel x:Name="SpecialPanel" Spacing="12" IsVisible="False">
+              <TextBlock Classes="title" Text="This one is different" />
+              <TextBlock x:Name="SpecialText" />
+              <Button x:Name="SpecialButton" Classes="main" Content="Open eBay's fee page" />
+            </StackPanel>
+            <StackPanel x:Name="ResultPanel" Spacing="14">
+              <Border Background="{DynamicResource SoftBrush}" CornerRadius="12" Padding="20,16">
+                <StackPanel>
+                  <TextBlock x:Name="KeepLabel" FontSize="16" />
+                  <TextBlock x:Name="KeepText" FontSize="46" FontWeight="Bold" Foreground="{DynamicResource AccentBrush}"
+                             AutomationProperties.Name="You keep" />
+                  <TextBlock x:Name="KeepHint" Classes="hint" />
+                </StackPanel>
+              </Border>
+              <StackPanel x:Name="Breakdown" Spacing="7" />
+            </StackPanel>
+          </Panel>
+        </ScrollViewer>
+      </Border>
+    </Grid>
+  </DockPanel>
+</Window>

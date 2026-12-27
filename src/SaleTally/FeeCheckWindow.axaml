@@ -1,0 +1,20 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="SaleTally.FeeCheckWindow"
+        Title="Checking eBay's fees" Icon="avares://SaleTally/Assets/saletally.ico"
+        Width="1000" Height="740" WindowStartupLocation="CenterOwner">
+  <DockPanel>
+    <Border DockPanel.Dock="Top" Background="{DynamicResource SoftBrush}" Padding="22,14">
+      <Grid ColumnDefinitions="*,Auto">
+        <StackPanel VerticalAlignment="Center">
+          <TextBlock x:Name="Headline" Classes="title" Text="Opening eBay's fee page…" />
+          <TextBlock x:Name="Details" Classes="hint"
+                     Text="If eBay asks whether you're human, just do what it says. SaleTally reads the fees as soon as the page shows them." />
+        </StackPanel>
+        <Button x:Name="DoneButton" Grid.Column="1" Content="Cancel" Margin="16,0,0,0" VerticalAlignment="Center" />
+      </Grid>
+    </Border>
+    <!-- web pages expect white paper behind them -->
+    <Border Background="White"><NativeWebView x:Name="Browser" Background="White" /></Border>
+  </DockPanel>
+</Window>

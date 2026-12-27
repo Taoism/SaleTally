@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/SaleTally.Core/SaleTally.Core.csproj" />
+  <Project Path="src/SaleTally/SaleTally.csproj" />
+  <Project Path="tools/DataTool/DataTool.csproj" />
+  <Project Path="tests/SaleTally.Tests/SaleTally.Tests.csproj" />
+</Solution>

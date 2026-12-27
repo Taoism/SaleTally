@@ -1,0 +1,92 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="SaleTally.SettingsWindow"
+        Title="Settings" Icon="avares://SaleTally/Assets/saletally.ico"
+        Width="640" Height="780" WindowStartupLocation="CenterOwner">
+  <DockPanel Margin="22,12,22,22">
+    <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8" Margin="0,14,0,0">
+      <Button x:Name="CancelButton" Content="Cancel" />
+      <Button x:Name="SaveButton" Classes="main" Content="Save" />
+    </StackPanel>
+    <TabControl Padding="0,14,0,0">
+      <TabItem Header="Setup">
+        <ScrollViewer>
+          <StackPanel Spacing="16" Margin="0,0,16,0">
+            <StackPanel>
+              <TextBlock Classes="label" Text="Your country" />
+              <ComboBox x:Name="CountryBox" HorizontalAlignment="Stretch" MaxDropDownHeight="380" AutomationProperties.Name="Your country" />
+            </StackPanel>
+            <Grid ColumnDefinitions="*,14,*">
+              <StackPanel>
+                <TextBlock Classes="label" Text="eBay site you sell on" />
+                <ComboBox x:Name="SiteBox" HorizontalAlignment="Stretch" MaxDropDownHeight="380" AutomationProperties.Name="eBay site you sell on" />
+              </StackPanel>
+              <StackPanel Grid.Column="2">
+                <TextBlock Classes="label" Text="Language" />
+                <ComboBox x:Name="LanguageBox" HorizontalAlignment="Stretch" MaxDropDownHeight="380" AutomationProperties.Name="Language" />
+              </StackPanel>
+            </Grid>
+            <StackPanel x:Name="ZipPanel">
+              <TextBlock Classes="label" Text="Your ZIP code" />
+              <TextBox x:Name="ZipBox" MaxLength="10" AutomationProperties.Name="Your ZIP code" />
+              <TextBlock Classes="hint" Margin="0,5,0,0" Text="Used for sales tax while you don't know the buyer's ZIP code. eBay charges the tax of the place it is shipped to." />
+            </StackPanel>
+            <StackPanel x:Name="RegionPanel">
+              <TextBlock Classes="label" Text="Your state, province or region" />
+              <ComboBox x:Name="RegionBox" HorizontalAlignment="Stretch" MaxDropDownHeight="380" AutomationProperties.Name="Your state, province or region" />
+            </StackPanel>
+            <StackPanel x:Name="SellerPanel">
+              <TextBlock Classes="label" Text="How you sell" />
+              <RadioButton x:Name="PrivateButton" GroupName="Seller" />
+              <RadioButton x:Name="BusinessButton" GroupName="Seller" />
+            </StackPanel>
+            <CheckBox x:Name="VatBox" Content="I'm registered for VAT or GST" />
+            <StackPanel>
+              <TextBlock Classes="label" Text="Colors" />
+              <ComboBox x:Name="ThemeBox" MinWidth="220" AutomationProperties.Name="Colors">
+                <ComboBoxItem Content="Same as Windows" />
+                <ComboBoxItem Content="Light" />
+                <ComboBoxItem Content="Dark" />
+              </ComboBox>
+            </StackPanel>
+            <Expander x:Name="KeysPanel" Header="Free keys (optional)" HorizontalAlignment="Stretch">
+              <StackPanel Spacing="8">
+                <TextBlock Classes="label" Text="eBay categories" Margin="0" />
+                <TextBlock Classes="hint" Text="With a free key from developer.ebay.com, SaleTally checks for new ebay.com categories every day." />
+                <TextBox x:Name="AppIdBox" PlaceholderText="App ID (Client ID)" AutomationProperties.Name="App ID" />
+                <TextBox x:Name="CertIdBox" PlaceholderText="Cert ID (Client Secret)" PasswordChar="•" AutomationProperties.Name="Cert ID" />
+                <Button x:Name="TestEbayButton" Content="Test" />
+                <TextBlock x:Name="EbayResult" Classes="hint" />
+                <TextBlock Classes="label" Text="US sales tax" Margin="0" />
+                <TextBlock Classes="hint" Text="A free key from zip.tax gives exact ZIP code rates in the states without official files (100 lookups a month)." />
+                <TextBox x:Name="ZipTaxBox" PlaceholderText="ZipTax API key" PasswordChar="•" AutomationProperties.Name="ZipTax API key" />
+                <Button x:Name="TestZipButton" Content="Test" />
+                <TextBlock x:Name="ZipResult" Classes="hint" />
+              </StackPanel>
+            </Expander>
+          </StackPanel>
+        </ScrollViewer>
+      </TabItem>
+      <TabItem Header="Updates">
+        <ScrollViewer>
+          <StackPanel Spacing="18" Margin="0,0,16,0">
+            <StackPanel Spacing="6">
+              <TextBlock Classes="label" Text="eBay fees" Margin="0" />
+              <TextBlock x:Name="FeeInfo" Classes="hint" />
+              <Button x:Name="FeesButton" />
+            </StackPanel>
+            <StackPanel Spacing="6">
+              <TextBlock Classes="label" Text="eBay categories" Margin="0" />
+              <TextBlock x:Name="CategoryInfo" Classes="hint" />
+            </StackPanel>
+            <StackPanel Spacing="6">
+              <TextBlock Classes="label" Text="Sales tax and VAT" Margin="0" />
+              <TextBlock Classes="hint" Text="US: official ZIP code rates for 25 states, state averages for the others. European VAT rates and the US files are checked every day. Other countries are updated with new versions of SaleTally." />
+              <TextBlock x:Name="TaxInfo" Classes="hint" />
+            </StackPanel>
+          </StackPanel>
+        </ScrollViewer>
+      </TabItem>
+    </TabControl>
+  </DockPanel>
+</Window>

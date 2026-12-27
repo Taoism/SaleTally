@@ -1,0 +1,4109 @@
+[
+ {
+  "Country": "GB",
+  "Site": "eBay.co.uk",
+  "Currency": "GBP",
+  "Culture": "en-GB",
+  "HelpPage": "https://www.ebay.co.uk/help/selling/fees-credits-invoices/fees-private-sellers?id=4822",
+  "Certainty": "Good",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 0,
+   "SmallOrderFee": 0,
+   "LargeOrderFee": 0,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 0,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Everything Else",
+      "Crafts",
+      "Event Tickets",
+      "Pet Supplies",
+      "Wholesale & Job Lots",
+      "Health & Beauty > Electronic Smoking",
+      "Antiques",
+      "Art",
+      "Collectables",
+      "Dolls & Bears",
+      "Pottery, Ceramics & Glass",
+      "Sports Memorabilia",
+      "Stamps",
+      "Baby",
+      "Garden & Patio",
+      "Health & Beauty",
+      "Musical Instruments & DJ Equipment",
+      "Sporting Goods",
+      "Toys & Games",
+      "Books, Comics & Magazines",
+      "Films & TV",
+      "Music",
+      "Cameras & Photography",
+      "Computers, Tablets & Networking",
+      "Mobile Phones & Communication",
+      "Sound & Vision",
+      "Video Games & Consoles",
+      "Business, Office & Industrial",
+      "Clothes, Shoes & Accessories",
+      "Health & Beauty > Hair Extensions & Wigs",
+      "Everything Else > Memorials & Funerals",
+      "Clothes, Shoes & Accessories > Men's Trainers",
+      "Clothes, Shoes & Accessories > Women's Trainers",
+      "Clothes, Shoes & Accessories > Women's Bags & Handbags",
+      "Coins",
+      "Holidays & Travel",
+      "Home, Furniture & DIY",
+      "Home, Furniture & DIY > Furniture",
+      "Home, Furniture & DIY > Bath",
+      "Home, Furniture & DIY > Appliances",
+      "Home, Furniture & DIY > DIY Tools",
+      "Jewellery & Watches",
+      "Jewellery & Watches > Watches, Parts & Accessories",
+      "Computers, Tablets & Networking > Laptops, Desktops & Tablets",
+      "Computers, Tablets & Networking > Printers",
+      "Computers, Tablets & Networking > Drives & Storage",
+      "Cameras & Photography > Cameras, Camcorders & Lenses",
+      "Mobile Phones & Communication > Mobile & Smart Phones",
+      "Sound & Vision > Televisions",
+      "Sound & Vision > Headphones",
+      "Sound & Vision > Home Audio",
+      "Sound & Vision > DVD & Blu-ray Players",
+      "Video Games & Consoles > Video Game Consoles",
+      "Sporting Goods > Tents",
+      "Vehicle Parts & Accessories",
+      "Vehicle Parts & Accessories > Car Tyres",
+      "Vehicle Parts & Accessories > Motorcycle Tyres",
+      "Vehicle Parts & Accessories > Sat Navs & GPS",
+      "Vehicle Parts & Accessories > Power Tools",
+      "NFTs"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 0,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 300,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0,
+   "VatOnFees": 0,
+   "VatInFees": 20,
+   "International": [
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3
+    }
+   ],
+   "BuyerFee": {
+    "Fixed": 0.1,
+    "Portions": [
+     {
+      "Percent": 7,
+      "Over": 0,
+      "UpTo": 20
+     },
+     {
+      "Percent": 4,
+      "Over": 20,
+      "UpTo": 300
+     },
+     {
+      "Percent": 2,
+      "Over": 300,
+      "UpTo": 4000
+     },
+     {
+      "Percent": 0,
+      "Over": 4000,
+      "UpTo": null
+     }
+    ]
+   }
+  },
+  "Business": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.3,
+   "LargeOrderFee": 0.4,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Everything Else",
+      "Crafts",
+      "Event Tickets",
+      "Pet Supplies",
+      "Wholesale & Job Lots",
+      "Health & Beauty > Electronic Smoking"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 12.9,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Antiques",
+      "Art",
+      "Collectables",
+      "Dolls & Bears",
+      "Pottery, Ceramics & Glass",
+      "Sports Memorabilia",
+      "Stamps"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 10.9,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     },
+     "SmallOrderFee": 0.1
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Baby",
+      "Garden & Patio",
+      "Health & Beauty",
+      "Musical Instruments & DJ Equipment",
+      "Sporting Goods",
+      "Toys & Games"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 10.9,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Books, Comics & Magazines",
+      "Films & TV",
+      "Music",
+      "Cameras & Photography",
+      "Computers, Tablets & Networking",
+      "Mobile Phones & Communication",
+      "Sound & Vision",
+      "Video Games & Consoles"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 9.9,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Business, Office & Industrial"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 12.5,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Clothes, Shoes & Accessories",
+      "Health & Beauty > Hair Extensions & Wigs",
+      "Everything Else > Memorials & Funerals"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11.9,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Clothes, Shoes & Accessories > Men's Trainers",
+      "Clothes, Shoes & Accessories > Women's Trainers"
+     ],
+     "Exceptions": [],
+     "Portions": [],
+     "Brackets": [
+      {
+       "Percent": 11.9,
+       "Min": null,
+       "MinIncluded": false,
+       "Max": 100,
+       "MaxIncluded": false,
+       "NoPerOrderFee": false
+      },
+      {
+       "Percent": 7,
+       "Min": 100,
+       "MinIncluded": true,
+       "Max": null,
+       "MaxIncluded": false,
+       "NoPerOrderFee": false
+      }
+     ],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Clothes, Shoes & Accessories > Women's Bags & Handbags"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 12.9,
+       "Over": 0,
+       "UpTo": 800
+      },
+      {
+       "Percent": 7,
+       "Over": 800,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Coins"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 10.9,
+       "Over": 0,
+       "UpTo": 450
+      },
+      {
+       "Percent": 3,
+       "Over": 450,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     },
+     "SmallOrderFee": 0.1
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Holidays & Travel"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 7.9,
+       "Over": 0,
+       "UpTo": 650
+      },
+      {
+       "Percent": 3,
+       "Over": 650,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Home, Furniture & DIY"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11.9,
+       "Over": 0,
+       "UpTo": 500
+      },
+      {
+       "Percent": 7.9,
+       "Over": 500,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     },
+     "SmallOrderFee": 0.1
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Home, Furniture & DIY > Furniture",
+      "Home, Furniture & DIY > Bath"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 10.9,
+       "Over": 0,
+       "UpTo": 500
+      },
+      {
+       "Percent": 7.9,
+       "Over": 500,
+       "UpTo": 1000
+      },
+      {
+       "Percent": 3,
+       "Over": 1000,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     },
+     "SmallOrderFee": 0.1
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Home, Furniture & DIY > Appliances",
+      "Home, Furniture & DIY > DIY Tools"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 6.9,
+       "Over": 0,
+       "UpTo": 400
+      },
+      {
+       "Percent": 3,
+       "Over": 400,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     },
+     "SmallOrderFee": 0.1
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Jewellery & Watches"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 14.9,
+       "Over": 0,
+       "UpTo": 1000
+      },
+      {
+       "Percent": 4,
+       "Over": 1000,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Jewellery & Watches > Watches, Parts & Accessories"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 12.9,
+       "Over": 0,
+       "UpTo": 750
+      },
+      {
+       "Percent": 3,
+       "Over": 750,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Computers, Tablets & Networking > Laptops, Desktops & Tablets",
+      "Computers, Tablets & Networking > Printers",
+      "Computers, Tablets & Networking > Drives & Storage",
+      "Cameras & Photography > Cameras, Camcorders & Lenses",
+      "Mobile Phones & Communication > Mobile & Smart Phones",
+      "Sound & Vision > Televisions",
+      "Sound & Vision > Headphones",
+      "Sound & Vision > Home Audio",
+      "Sound & Vision > DVD & Blu-ray Players"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 6.9,
+       "Over": 0,
+       "UpTo": 1000
+      },
+      {
+       "Percent": 3,
+       "Over": 1000,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Video Games & Consoles > Video Game Consoles"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 6.9,
+       "Over": 0,
+       "UpTo": 400
+      },
+      {
+       "Percent": 2,
+       "Over": 400,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Sporting Goods > Tents"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 10.9,
+       "Over": 0,
+       "UpTo": 250
+      },
+      {
+       "Percent": 7.9,
+       "Over": 250,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Vehicle Parts & Accessories"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 9.5,
+       "Over": 0,
+       "UpTo": 750
+      },
+      {
+       "Percent": 3,
+       "Over": 750,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Vehicle Parts & Accessories > Car Tyres",
+      "Vehicle Parts & Accessories > Motorcycle Tyres",
+      "Vehicle Parts & Accessories > Sat Navs & GPS",
+      "Vehicle Parts & Accessories > Power Tools"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 6.9,
+       "Over": 0,
+       "UpTo": 750
+      },
+      {
+       "Percent": 3,
+       "Over": 750,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "NFTs"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 5,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.35,
+   "VatOnFees": 20,
+   "VatInFees": 0,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "DK",
+      "FI",
+      "IS",
+      "NO",
+      "SE"
+     ],
+     "Percent": 1.05
+    },
+    {
+     "To": [
+      "US",
+      "CA"
+     ],
+     "Percent": 1.8
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 2
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Keywords": {
+   "Clothes, Shoes & Accessories": "dress dresses clothing clothes shirt tshirt jeans jacket coat jumper shoes boots fashion",
+   "Clothes, Shoes & Accessories > Women's Bags & Handbags": "purse bag handbag",
+   "Clothes, Shoes & Accessories > Men's Trainers": "sneakers trainer nike adidas",
+   "Clothes, Shoes & Accessories > Women's Trainers": "sneakers trainer nike adidas",
+   "Books, Comics & Magazines": "book cookbook novel textbook comic",
+   "Music": "cd cds vinyl records lp",
+   "Films & TV": "dvd dvds blu ray film movie",
+   "Toys & Games": "lego toy board game puzzle pokemon cards",
+   "Collectables": "pokemon trading cards collectible badges militaria",
+   "Mobile Phones & Communication > Mobile & Smart Phones": "iphone samsung phone smartphone",
+   "Video Games & Consoles > Video Game Consoles": "playstation ps5 xbox nintendo switch",
+   "Video Games & Consoles": "game games",
+   "Sound & Vision > Televisions": "tv telly",
+   "Computers, Tablets & Networking > Laptops, Desktops & Tablets": "laptop ipad pc macbook computer",
+   "Home, Furniture & DIY": "kitchen bedding lamp curtains cookware decor",
+   "Home, Furniture & DIY > Furniture": "sofa table chair bed wardrobe",
+   "Home, Furniture & DIY > Appliances": "fridge washing machine hoover vacuum kettle",
+   "Home, Furniture & DIY > DIY Tools": "drill saw tool",
+   "Jewellery & Watches": "jewelry ring necklace bracelet earrings",
+   "Jewellery & Watches > Watches, Parts & Accessories": "watch",
+   "Vehicle Parts & Accessories": "car parts motor motorbike",
+   "Health & Beauty": "makeup perfume skincare",
+   "Baby": "pram buggy cot",
+   "Garden & Patio": "plants lawnmower bbq",
+   "Sporting Goods": "bike bicycle golf fishing gym football",
+   "Musical Instruments & DJ Equipment": "guitar piano keyboard drums",
+   "Pet Supplies": "dog cat aquarium",
+   "Crafts": "sewing fabric yarn knitting",
+   "Pottery, Ceramics & Glass": "china plates vase"
+  }
+ },
+ {
+  "Country": "CA",
+  "Site": "eBay.ca",
+  "Currency": "CAD",
+  "Culture": "en-CA",
+  "HelpPage": "https://www.ebay.ca/help/selling/fees-credits-invoices/selling-fees?id=4822",
+  "Certainty": "Good",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.3,
+   "LargeOrderFee": 0.4,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Most Categories",
+      "Clothing, Shoes & Accessories",
+      "Electronics",
+      "Home & Garden",
+      "Toys & Hobbies",
+      "Collectibles",
+      "Sporting Goods",
+      "Cameras & Photo",
+      "Computers, Tablets & Networking",
+      "Cell Phones & Accessories",
+      "Video Games & Consoles",
+      "Health & Beauty",
+      "Baby",
+      "Crafts",
+      "Art",
+      "Antiques",
+      "Pet Supplies",
+      "Pottery & Glass",
+      "Stamps",
+      "Business & Industrial",
+      "Musical Instruments & Gear",
+      "Music > Vinyl Records",
+      "eBay Motors > Parts & Accessories"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 13.6,
+       "Over": 0,
+       "UpTo": 7500
+      },
+      {
+       "Percent": 2.35,
+       "Over": 7500,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 250,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Books & Magazines",
+      "Movies & TV",
+      "Music"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 15.3,
+       "Over": 0,
+       "UpTo": 7500
+      },
+      {
+       "Percent": 2.35,
+       "Over": 7500,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 250,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Coins & Paper Money",
+      "Collectibles > Comic Books & Memorabilia",
+      "Collectibles > Trading Cards",
+      "Toys & Hobbies > Collectible Card Games"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 13.25,
+       "Over": 0,
+       "UpTo": 7500
+      },
+      {
+       "Percent": 2.35,
+       "Over": 7500,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 250,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Coins & Paper Money > Bullion"
+     ],
+     "Exceptions": [],
+     "Portions": [],
+     "Brackets": [
+      {
+       "Percent": 13.6,
+       "Min": null,
+       "MinIncluded": false,
+       "Max": 7500,
+       "MaxIncluded": true,
+       "NoPerOrderFee": false
+      },
+      {
+       "Percent": 7,
+       "Min": 7500,
+       "MinIncluded": false,
+       "Max": null,
+       "MaxIncluded": false,
+       "NoPerOrderFee": false
+      }
+     ],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 250,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Musical Instruments & Gear > Guitars & Basses"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 6.7,
+       "Over": 0,
+       "UpTo": 7500
+      },
+      {
+       "Percent": 2.35,
+       "Over": 7500,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 250,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Clothing, Shoes & Accessories > Men > Athletic Shoes",
+      "Clothing, Shoes & Accessories > Women > Athletic Shoes"
+     ],
+     "Exceptions": [],
+     "Portions": [],
+     "Brackets": [
+      {
+       "Percent": 13.6,
+       "Min": null,
+       "MinIncluded": false,
+       "Max": 150,
+       "MaxIncluded": false,
+       "NoPerOrderFee": false
+      },
+      {
+       "Percent": 8,
+       "Min": 150,
+       "MinIncluded": true,
+       "Max": null,
+       "MaxIncluded": false,
+       "NoPerOrderFee": true
+      }
+     ],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 250,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Business & Industrial > Heavy Equipment"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 3,
+       "Over": 0,
+       "UpTo": 15000
+      },
+      {
+       "Percent": 0.5,
+       "Over": 15000,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 250,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "NFTs"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 5,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 250,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0,
+   "VatOnFees": 0,
+   "VatInFees": 0,
+   "International": [
+    {
+     "To": [
+      "US"
+     ],
+     "Percent": 0.4
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 1
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Business": null,
+  "Keywords": {
+   "Clothing, Shoes & Accessories": "purse handbag dress shirt jeans jacket shoes boots",
+   "Books & Magazines": "book cookbook novel",
+   "Music": "cd cds",
+   "Movies & TV": "dvd blu ray",
+   "Toys & Hobbies": "lego toy puzzle",
+   "Collectibles > Trading Cards": "hockey pokemon",
+   "Video Games & Consoles": "playstation xbox nintendo",
+   "Home & Garden": "kitchen furniture cookware tool"
+  }
+ },
+ {
+  "Country": "AU",
+  "Site": "eBay.com.au",
+  "Currency": "AUD",
+  "Culture": "en-AU",
+  "HelpPage": "https://www.ebay.com.au/help/selling/fees-credits-invoices/selling-fees?id=4822",
+  "Certainty": "Good",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 0,
+   "SmallOrderFee": 0,
+   "LargeOrderFee": 0,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 0,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Everything Else",
+      "Antiques",
+      "Art",
+      "Baby",
+      "Books, Magazines",
+      "Business & Industrial",
+      "Cameras",
+      "Clothing, Shoes & Accessories",
+      "Coins",
+      "Collectables",
+      "Computers, Tablets & Networking",
+      "Crafts",
+      "Dolls & Bears",
+      "Electronics",
+      "Health & Beauty",
+      "Home & Garden",
+      "Home Appliances",
+      "Jewellery & Watches",
+      "Movies",
+      "Music",
+      "Musical Instruments",
+      "Pet Supplies",
+      "Phones & Accessories",
+      "Sporting Goods",
+      "Stamps",
+      "Toys, Hobbies",
+      "Vehicle Parts & Accessories",
+      "Video Games & Consoles"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 0,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0,
+   "VatOnFees": 0,
+   "VatInFees": 10,
+   "International": [
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3
+    }
+   ],
+   "BuyerFee": {
+    "Fixed": 0.3,
+    "Portions": [
+     {
+      "Percent": 8,
+      "Over": 0,
+      "UpTo": 20
+     },
+     {
+      "Percent": 6,
+      "Over": 20,
+      "UpTo": 500
+     },
+     {
+      "Percent": 4,
+      "Over": 500,
+      "UpTo": 5000
+     },
+     {
+      "Percent": 0,
+      "Over": 5000,
+      "UpTo": null
+     }
+    ]
+   }
+  },
+  "Business": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 0,
+   "SmallOrderFee": 0.3,
+   "LargeOrderFee": 0.3,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 5.5,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Everything Else",
+      "Antiques",
+      "Art",
+      "Baby",
+      "Books, Magazines",
+      "Business & Industrial",
+      "Cameras",
+      "Clothing, Shoes & Accessories",
+      "Coins",
+      "Collectables",
+      "Computers, Tablets & Networking",
+      "Crafts",
+      "Dolls & Bears",
+      "Electronics",
+      "Health & Beauty",
+      "Home & Garden",
+      "Home Appliances",
+      "Jewellery & Watches",
+      "Movies",
+      "Music",
+      "Musical Instruments",
+      "Pet Supplies",
+      "Phones & Accessories",
+      "Sporting Goods",
+      "Stamps",
+      "Toys, Hobbies",
+      "Vehicle Parts & Accessories",
+      "Video Games & Consoles"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 13.4,
+       "Over": 0,
+       "UpTo": 4000
+      },
+      {
+       "Percent": 2.5,
+       "Over": 4000,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0,
+   "VatOnFees": 0,
+   "VatInFees": 10,
+   "International": [
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Keywords": {
+   "Clothing, Shoes & Accessories": "dress shirt handbag shoes",
+   "Books, Magazines": "book cookbook"
+  },
+  "PrivateLabel": "Up to A$25,000 a year (free selling)",
+  "BusinessLabel": "Pro Starter"
+ },
+ {
+  "Country": "DE",
+  "Site": "eBay.de",
+  "Currency": "EUR",
+  "Culture": "de-DE",
+  "HelpPage": "https://www.ebay.de/help/selling/fees-credits-invoices/selling-fees?id=4809",
+  "Certainty": "Unsure",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 0,
+   "SmallOrderFee": 0,
+   "LargeOrderFee": 0,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 0,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Sonstiges",
+      "Sport",
+      "Möbel & Wohnen",
+      "Baby",
+      "Haustierbedarf",
+      "Bastel- & Künstlerbedarf",
+      "Büro & Schreibwaren",
+      "Business & Industrie",
+      "Feinschmecker",
+      "Reisen",
+      "Computer, Tablets & Netzwerk",
+      "Handys & Smartphones",
+      "Konsolen",
+      "TV, Video & Audio",
+      "Foto & Camcorder",
+      "Drucker & Scanner",
+      "Haushaltsgeräte",
+      "Technik-Zubehör",
+      "Computer, Tablets & Netzwerk > Zubehör",
+      "Handys & Smartphones > Zubehör",
+      "TV, Video & Audio > Zubehör",
+      "Foto & Camcorder > Zubehör",
+      "Garten & Terrasse",
+      "Heimwerker",
+      "Musikinstrumente",
+      "Kleidung & Accessoires",
+      "Bücher & Zeitschriften",
+      "Filme & Serien",
+      "Musik",
+      "PC- & Videospiele",
+      "Tickets",
+      "Auto & Motorrad: Teile",
+      "Spielzeug",
+      "Beauty & Gesundheit",
+      "Sammeln & Seltenes",
+      "Briefmarken",
+      "Antiquitäten & Kunst",
+      "Uhren & Schmuck",
+      "Uhren & Schmuck > Armband- & Taschenuhren",
+      "Modellbau",
+      "Trading Cards",
+      "Sammelkartenspiele",
+      "Münzen",
+      "Auto & Motorrad: Teile > Reifen & Felgen"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 0,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.5,
+      "FreeListings": 320,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0,
+   "VatOnFees": 0,
+   "VatInFees": 19,
+   "International": [
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 5
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Business": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.35,
+   "LargeOrderFee": 0.45,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Sonstiges",
+      "Sport",
+      "Möbel & Wohnen",
+      "Baby",
+      "Haustierbedarf",
+      "Bastel- & Künstlerbedarf",
+      "Büro & Schreibwaren",
+      "Business & Industrie",
+      "Feinschmecker",
+      "Reisen"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 14,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Computer, Tablets & Netzwerk",
+      "Handys & Smartphones",
+      "Konsolen",
+      "TV, Video & Audio",
+      "Foto & Camcorder",
+      "Drucker & Scanner",
+      "Haushaltsgeräte"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 7,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Technik-Zubehör",
+      "Computer, Tablets & Netzwerk > Zubehör",
+      "Handys & Smartphones > Zubehör",
+      "TV, Video & Audio > Zubehör",
+      "Foto & Camcorder > Zubehör"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 12,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Garten & Terrasse",
+      "Heimwerker"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 13,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Musikinstrumente"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Kleidung & Accessoires",
+      "Bücher & Zeitschriften",
+      "Filme & Serien",
+      "Musik",
+      "PC- & Videospiele",
+      "Tickets",
+      "Auto & Motorrad: Teile",
+      "Spielzeug",
+      "Beauty & Gesundheit",
+      "Sammeln & Seltenes",
+      "Briefmarken",
+      "Antiquitäten & Kunst"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 12,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 3,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Uhren & Schmuck"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 16,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 3,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Uhren & Schmuck > Armband- & Taschenuhren"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 3,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Modellbau",
+      "Trading Cards",
+      "Sammelkartenspiele"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 3,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Münzen",
+      "Auto & Motorrad: Teile > Reifen & Felgen"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 6.5,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 3,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0,
+   "VatOnFees": 19,
+   "VatInFees": 0,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.2
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.6
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.3
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Keywords": {
+   "Kleidung & Accessoires": "handtasche tasche kleid hose hemd jacke schuhe mode sneaker",
+   "Bücher & Zeitschriften": "buch kochbuch roman",
+   "Musik": "cd schallplatte vinyl",
+   "Filme & Serien": "dvd blu ray",
+   "Spielzeug": "lego puppe puzzle",
+   "Trading Cards": "pokemon karten",
+   "Sammelkartenspiele": "pokemon karten",
+   "Konsolen": "playstation xbox nintendo",
+   "Handys & Smartphones": "iphone samsung telefon",
+   "Computer, Tablets & Netzwerk": "laptop notebook ipad",
+   "Möbel & Wohnen": "sofa tisch stuhl lampe geschirr küche",
+   "Haushaltsgeräte": "kühlschrank waschmaschine staubsauger kaffeemaschine",
+   "Heimwerker": "bohrmaschine werkzeug säge",
+   "Uhren & Schmuck": "ring kette armband ohrringe",
+   "Uhren & Schmuck > Armband- & Taschenuhren": "uhr",
+   "Beauty & Gesundheit": "parfum kosmetik",
+   "Musikinstrumente": "gitarre klavier",
+   "Sport": "fahrrad",
+   "Haustierbedarf": "hund katze"
+  }
+ },
+ {
+  "Country": "FR",
+  "Site": "eBay.fr",
+  "Currency": "EUR",
+  "Culture": "fr-FR",
+  "HelpPage": "https://www.ebay.fr/help/selling/fees-credits-invoices/selling-fees?id=4809",
+  "Certainty": "Good",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 0,
+   "SmallOrderFee": 0,
+   "LargeOrderFee": 0,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 0,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Autres catégories",
+      "Maison",
+      "Jardin",
+      "Bricolage",
+      "Animalerie",
+      "Bébé",
+      "Auto, moto : pièces et accessoires",
+      "Livres, BD, revues",
+      "DVD, cinéma",
+      "Musique, CD, vinyles",
+      "Jeux vidéo",
+      "Instruments de musique",
+      "Sports, vacances",
+      "Équipement pro",
+      "Téléphones",
+      "Informatique, tablettes",
+      "Image, son",
+      "Photo, caméscopes",
+      "Consoles",
+      "Électroménager",
+      "Accessoires électroniques",
+      "Auto, moto : pièces et accessoires > Pneus et jantes",
+      "Montres",
+      "Vêtements, accessoires > Sacs à main",
+      "Bijoux",
+      "Vêtements, accessoires",
+      "Beauté, bien-être, parfums",
+      "Valises",
+      "Collections",
+      "Art, antiquités",
+      "Jouets et jeux",
+      "Monnaies",
+      "Timbres",
+      "Céramiques, verres"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 0,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 150,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0,
+   "VatOnFees": 0,
+   "VatInFees": 20,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0.0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.44
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.92
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.96
+    }
+   ],
+   "BuyerFee": {
+    "Fixed": 0.1,
+    "Portions": [
+     {
+      "Percent": 7,
+      "Over": 0,
+      "UpTo": 20
+     },
+     {
+      "Percent": 4,
+      "Over": 20,
+      "UpTo": 300
+     },
+     {
+      "Percent": 2,
+      "Over": 300,
+      "UpTo": 4000
+     },
+     {
+      "Percent": 0,
+      "Over": 4000,
+      "UpTo": null
+     }
+    ]
+   }
+  },
+  "Business": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 0,
+   "SmallOrderFee": 0.35,
+   "LargeOrderFee": 0.35,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Autres catégories",
+      "Maison",
+      "Jardin",
+      "Bricolage",
+      "Animalerie",
+      "Bébé",
+      "Auto, moto : pièces et accessoires",
+      "Livres, BD, revues",
+      "DVD, cinéma",
+      "Musique, CD, vinyles",
+      "Jeux vidéo",
+      "Instruments de musique",
+      "Sports, vacances",
+      "Équipement pro"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 9,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Téléphones",
+      "Informatique, tablettes",
+      "Image, son",
+      "Photo, caméscopes",
+      "Consoles",
+      "Électroménager"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 5,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Accessoires électroniques"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 7.5,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Auto, moto : pièces et accessoires > Pneus et jantes"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 5,
+       "Over": 0,
+       "UpTo": 500
+      },
+      {
+       "Percent": 2,
+       "Over": 500,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Montres",
+      "Vêtements, accessoires > Sacs à main"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 12,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 2,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Bijoux"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 12,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 4,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Vêtements, accessoires",
+      "Beauté, bien-être, parfums",
+      "Valises"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 12,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Collections",
+      "Art, antiquités",
+      "Jouets et jeux",
+      "Monnaies",
+      "Timbres",
+      "Céramiques, verres"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 9,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 2,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.3,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.35,
+   "VatOnFees": 20,
+   "VatInFees": 0,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.2
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.6
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.3
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Keywords": {
+   "Vêtements, accessoires": "robe pantalon chemise veste chaussures baskets mode",
+   "Vêtements, accessoires > Sacs à main": "sac pochette",
+   "Livres, BD, revues": "livre cuisine roman",
+   "Musique, CD, vinyles": "disque vinyle",
+   "Jouets et jeux": "lego poupée puzzle",
+   "Collections": "cartes pokemon",
+   "Téléphones": "iphone samsung portable smartphone",
+   "Informatique, tablettes": "ordinateur portable ipad",
+   "Consoles": "playstation xbox nintendo",
+   "Image, son": "télévision tv casque enceinte",
+   "Maison": "meuble canapé table lampe vaisselle",
+   "Bricolage": "perceuse outil",
+   "Bijoux": "bague collier bracelet",
+   "Montres": "montre",
+   "Électroménager": "réfrigérateur aspirateur cafetière"
+  }
+ },
+ {
+  "Country": "IT",
+  "Site": "eBay.it",
+  "Currency": "EUR",
+  "Culture": "it-IT",
+  "HelpPage": "https://www.ebay.it/help/selling/fees-credits-invoices/selling-fees?id=4809",
+  "Certainty": "Unsure",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 0,
+   "SmallOrderFee": 0,
+   "LargeOrderFee": 0,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 0,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Altre categorie",
+      "Abbigliamento e accessori",
+      "Bellezza e salute",
+      "Sport e viaggi",
+      "Libri e riviste",
+      "Musica, CD e vinili",
+      "Film e DVD",
+      "Videogiochi",
+      "Casa, arredamento e bricolage",
+      "Hobby creativi",
+      "Infanzia e premaman",
+      "Cibi e bevande",
+      "Giardino e arredamento esterni",
+      "Moto: ricambi e accessori",
+      "Giardino e arredamento esterni > Piscine, mobili e capanni",
+      "Auto: ricambi e accessori",
+      "Auto: ricambi e accessori > Ruote e pneumatici",
+      "Elettrodomestici > Ricambi",
+      "Telefonia e cellulari > Accessori",
+      "Informatica > Accessori per laptop e tablet",
+      "Telefonia e cellulari",
+      "Informatica",
+      "TV, audio e video",
+      "Elettrodomestici",
+      "Fotografia e video",
+      "Console",
+      "Libri e riviste > Fumetti",
+      "Bellezza e salute > Prodotti elettrici",
+      "Accessori per TV, foto e informatica",
+      "Strumenti musicali > Accessori",
+      "Carte collezionabili",
+      "Action figure",
+      "Arte e antiquariato",
+      "Giocattoli e modellismo",
+      "Monete e banconote",
+      "Francobolli",
+      "Collezionismo",
+      "Abbigliamento e accessori > Borse",
+      "Orologi",
+      "Gioielli",
+      "Abbigliamento e accessori > Scarpe"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 0,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 150,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0,
+   "VatOnFees": 0,
+   "VatInFees": 22,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0.0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.46
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.95
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 4.03
+    }
+   ],
+   "BuyerFee": {
+    "Fixed": 0.1,
+    "Portions": [
+     {
+      "Percent": 7,
+      "Over": 0,
+      "UpTo": 20
+     },
+     {
+      "Percent": 4,
+      "Over": 20,
+      "UpTo": 300
+     },
+     {
+      "Percent": 2,
+      "Over": 300,
+      "UpTo": 4000
+     },
+     {
+      "Percent": 0,
+      "Over": 4000,
+      "UpTo": null
+     }
+    ]
+   }
+  },
+  "Business": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 0,
+   "SmallOrderFee": 0.35,
+   "LargeOrderFee": 0.35,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Altre categorie",
+      "Abbigliamento e accessori",
+      "Bellezza e salute",
+      "Sport e viaggi",
+      "Libri e riviste",
+      "Musica, CD e vinili",
+      "Film e DVD",
+      "Videogiochi",
+      "Casa, arredamento e bricolage",
+      "Hobby creativi",
+      "Infanzia e premaman",
+      "Cibi e bevande"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Giardino e arredamento esterni",
+      "Moto: ricambi e accessori"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 12,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Giardino e arredamento esterni > Piscine, mobili e capanni"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 12,
+       "Over": 0,
+       "UpTo": 250
+      },
+      {
+       "Percent": 10,
+       "Over": 250,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Auto: ricambi e accessori"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 12.5,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Auto: ricambi e accessori > Ruote e pneumatici"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 6.5,
+       "Over": 0,
+       "UpTo": 500
+      },
+      {
+       "Percent": 2,
+       "Over": 500,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Elettrodomestici > Ricambi",
+      "Telefonia e cellulari > Accessori",
+      "Informatica > Accessori per laptop e tablet"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 9.5,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Telefonia e cellulari",
+      "Informatica",
+      "TV, audio e video",
+      "Elettrodomestici",
+      "Fotografia e video",
+      "Console",
+      "Libri e riviste > Fumetti",
+      "Bellezza e salute > Prodotti elettrici"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 6.5,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Accessori per TV, foto e informatica",
+      "Strumenti musicali > Accessori"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 8.5,
+       "Over": 0,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Carte collezionabili",
+      "Action figure"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 6.5,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 2,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Arte e antiquariato",
+      "Giocattoli e modellismo",
+      "Monete e banconote",
+      "Francobolli",
+      "Collezionismo",
+      "Abbigliamento e accessori > Borse"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 2,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Orologi"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 100
+      },
+      {
+       "Percent": 5,
+       "Over": 100,
+       "UpTo": 990
+      },
+      {
+       "Percent": 2,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Gioielli"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 4,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    },
+    {
+     "IsDefault": false,
+     "Categories": [
+      "Abbigliamento e accessori > Scarpe"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 100
+      },
+      {
+       "Percent": 5,
+       "Over": 100,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.35,
+   "VatOnFees": 22,
+   "VatInFees": 0,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.2
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.6
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.3
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Keywords": {
+   "Abbigliamento e accessori": "vestito pantaloni camicia giacca moda",
+   "Abbigliamento e accessori > Borse": "borsa borsetta",
+   "Abbigliamento e accessori > Scarpe": "sneakers stivali",
+   "Libri e riviste": "libro cucina romanzo",
+   "Musica, CD e vinili": "vinile disco",
+   "Giocattoli e modellismo": "lego bambola puzzle",
+   "Carte collezionabili": "pokemon",
+   "Telefonia e cellulari": "iphone samsung telefono smartphone",
+   "Informatica": "computer portatile notebook ipad",
+   "Console": "playstation xbox nintendo",
+   "Casa, arredamento e bricolage": "mobile divano tavolo lampada piatti trapano",
+   "Gioielli": "anello collana bracciale",
+   "Orologi": "orologio"
+  }
+ },
+ {
+  "Country": "ES",
+  "Site": "eBay.es",
+  "Currency": "EUR",
+  "Culture": "es-ES",
+  "HelpPage": "https://www.ebay.es/help/selling/fees-credits-invoices/selling-fees?id=4822",
+  "Certainty": "Unsure",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.05,
+   "LargeOrderFee": 0.35,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Otras categorías",
+      "Ropa, calzado y complementos",
+      "Libros, revistas y cómics",
+      "Música",
+      "Cine, DVD y películas",
+      "Videojuegos y consolas",
+      "Juguetes",
+      "Hogar y muebles",
+      "Jardín",
+      "Bricolaje",
+      "Electrodomésticos",
+      "Informática y tablets",
+      "Móviles y telefonía",
+      "Imagen y sonido",
+      "Cámaras y fotografía",
+      "Belleza y salud",
+      "Bebés",
+      "Deportes",
+      "Coches y motos: recambios y accesorios",
+      "Relojes y joyas",
+      "Instrumentos musicales",
+      "Coleccionismo",
+      "Arte y antigüedades",
+      "Monedas y billetes",
+      "Sellos",
+      "Equipamiento y maquinaria"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11.5,
+       "Over": 0,
+       "UpTo": 2000
+      },
+      {
+       "Percent": 2,
+       "Over": 2000,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 150,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.42,
+   "VatOnFees": 0,
+   "VatInFees": 21,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0.0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.45
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.94
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.99
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Business": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.35,
+   "LargeOrderFee": 0.45,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Otras categorías",
+      "Ropa, calzado y complementos",
+      "Libros, revistas y cómics",
+      "Música",
+      "Cine, DVD y películas",
+      "Videojuegos y consolas",
+      "Juguetes",
+      "Hogar y muebles",
+      "Jardín",
+      "Bricolaje",
+      "Electrodomésticos",
+      "Informática y tablets",
+      "Móviles y telefonía",
+      "Imagen y sonido",
+      "Cámaras y fotografía",
+      "Belleza y salud",
+      "Bebés",
+      "Deportes",
+      "Coches y motos: recambios y accesorios",
+      "Relojes y joyas",
+      "Instrumentos musicales",
+      "Coleccionismo",
+      "Arte y antigüedades",
+      "Monedas y billetes",
+      "Sellos",
+      "Equipamiento y maquinaria"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 9,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 2,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.35,
+   "VatOnFees": 21,
+   "VatInFees": 0,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.2
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.6
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.3
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Keywords": {
+   "Ropa, calzado y complementos": "bolso vestido pantalón camisa chaqueta zapatos zapatillas",
+   "Libros, revistas y cómics": "libro cocina novela",
+   "Música": "cd vinilo disco",
+   "Juguetes": "lego muñeca puzzle",
+   "Coleccionismo": "cartas pokemon",
+   "Móviles y telefonía": "iphone samsung teléfono",
+   "Informática y tablets": "ordenador portátil ipad",
+   "Videojuegos y consolas": "playstation xbox nintendo",
+   "Hogar y muebles": "sofá mesa silla lámpara vajilla",
+   "Bricolaje": "taladro herramienta",
+   "Relojes y joyas": "reloj anillo collar pulsera"
+  }
+ },
+ {
+  "Country": "IE",
+  "Site": "eBay.ie",
+  "Currency": "EUR",
+  "Culture": "en-IE",
+  "HelpPage": "https://www.ebay.ie/help/selling/fees-credits-invoices/selling-fees?id=4809",
+  "Certainty": "Unsure",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.35,
+   "LargeOrderFee": 0.35,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Everything Else",
+      "Antiques",
+      "Art",
+      "Baby",
+      "Books, Magazines",
+      "Business & Industrial",
+      "Cameras",
+      "Clothing, Shoes & Accessories",
+      "Coins",
+      "Collectables",
+      "Computers, Tablets & Networking",
+      "Crafts",
+      "Dolls & Bears",
+      "Electronics",
+      "Health & Beauty",
+      "Home & Garden",
+      "Home Appliances",
+      "Jewellery & Watches",
+      "Movies",
+      "Music",
+      "Musical Instruments",
+      "Pet Supplies",
+      "Phones & Accessories",
+      "Sporting Goods",
+      "Stamps",
+      "Toys, Hobbies",
+      "Vehicle Parts & Accessories",
+      "Video Games & Consoles"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 1990
+      },
+      {
+       "Percent": 2,
+       "Over": 1990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 150,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.42,
+   "VatOnFees": 0,
+   "VatInFees": 23,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0.0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.48
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.97
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 4.06
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Business": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.35,
+   "LargeOrderFee": 0.45,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Everything Else",
+      "Antiques",
+      "Art",
+      "Baby",
+      "Books, Magazines",
+      "Business & Industrial",
+      "Cameras",
+      "Clothing, Shoes & Accessories",
+      "Coins",
+      "Collectables",
+      "Computers, Tablets & Networking",
+      "Crafts",
+      "Dolls & Bears",
+      "Electronics",
+      "Health & Beauty",
+      "Home & Garden",
+      "Home Appliances",
+      "Jewellery & Watches",
+      "Movies",
+      "Music",
+      "Musical Instruments",
+      "Pet Supplies",
+      "Phones & Accessories",
+      "Sporting Goods",
+      "Stamps",
+      "Toys, Hobbies",
+      "Vehicle Parts & Accessories",
+      "Video Games & Consoles"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 2,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.35,
+   "VatOnFees": 23,
+   "VatInFees": 0,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.2
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.6
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.3
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Keywords": {
+   "Clothing, Shoes & Accessories": "dress shirt handbag shoes",
+   "Books, Magazines": "book cookbook"
+  }
+ },
+ {
+  "Country": "NL",
+  "Site": "eBay.nl",
+  "Currency": "EUR",
+  "Culture": "nl-NL",
+  "HelpPage": "https://www.ebay.nl/help/selling/fees-credits-invoices/selling-fees?id=4809",
+  "Certainty": "Unsure",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.35,
+   "LargeOrderFee": 0.35,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Overige categorieën",
+      "Kleding, schoenen en accessoires",
+      "Boeken en tijdschriften",
+      "Muziek",
+      "Films en dvd",
+      "Games en consoles",
+      "Speelgoed",
+      "Huis en meubels",
+      "Tuin",
+      "Klussen",
+      "Huishoudelijke apparaten",
+      "Computers en tablets",
+      "Telefoons",
+      "TV, audio en video",
+      "Foto en camera",
+      "Schoonheid en gezondheid",
+      "Baby",
+      "Sport",
+      "Auto- en motoronderdelen",
+      "Sieraden en horloges",
+      "Muziekinstrumenten",
+      "Verzamelen",
+      "Kunst en antiek",
+      "Munten",
+      "Postzegels",
+      "Zakelijk"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 1990
+      },
+      {
+       "Percent": 2,
+       "Over": 1990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 150,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.42,
+   "VatOnFees": 0,
+   "VatInFees": 21,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0.0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.45
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.94
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.99
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Business": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.35,
+   "LargeOrderFee": 0.45,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Overige categorieën",
+      "Kleding, schoenen en accessoires",
+      "Boeken en tijdschriften",
+      "Muziek",
+      "Films en dvd",
+      "Games en consoles",
+      "Speelgoed",
+      "Huis en meubels",
+      "Tuin",
+      "Klussen",
+      "Huishoudelijke apparaten",
+      "Computers en tablets",
+      "Telefoons",
+      "TV, audio en video",
+      "Foto en camera",
+      "Schoonheid en gezondheid",
+      "Baby",
+      "Sport",
+      "Auto- en motoronderdelen",
+      "Sieraden en horloges",
+      "Muziekinstrumenten",
+      "Verzamelen",
+      "Kunst en antiek",
+      "Munten",
+      "Postzegels",
+      "Zakelijk"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 2,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.35,
+   "VatOnFees": 21,
+   "VatInFees": 0,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.2
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.6
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.3
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Keywords": {
+   "Kleding, schoenen en accessoires": "handtas tas jurk broek jas sneakers",
+   "Boeken en tijdschriften": "boek kookboek roman",
+   "Muziek": "cd vinyl lp",
+   "Speelgoed": "lego pop puzzel",
+   "Verzamelen": "pokemon kaarten",
+   "Telefoons": "iphone samsung",
+   "Computers en tablets": "laptop ipad",
+   "Huis en meubels": "bank tafel stoel lamp servies",
+   "Sieraden en horloges": "ring ketting horloge"
+  }
+ },
+ {
+  "Country": "BE",
+  "Site": "eBay.be",
+  "Currency": "EUR",
+  "Culture": "nl-BE",
+  "HelpPage": "https://www.ebay.be/help/selling/fees-credits-invoices/selling-fees?id=4809",
+  "Certainty": "Unsure",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.35,
+   "LargeOrderFee": 0.35,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Overige categorieën",
+      "Kleding, schoenen en accessoires",
+      "Boeken en tijdschriften",
+      "Muziek",
+      "Films en dvd",
+      "Games en consoles",
+      "Speelgoed",
+      "Huis en meubels",
+      "Tuin",
+      "Klussen",
+      "Huishoudelijke apparaten",
+      "Computers en tablets",
+      "Telefoons",
+      "TV, audio en video",
+      "Foto en camera",
+      "Schoonheid en gezondheid",
+      "Baby",
+      "Sport",
+      "Auto- en motoronderdelen",
+      "Sieraden en horloges",
+      "Muziekinstrumenten",
+      "Verzamelen",
+      "Kunst en antiek",
+      "Munten",
+      "Postzegels",
+      "Zakelijk"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 1990
+      },
+      {
+       "Percent": 2,
+       "Over": 1990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 150,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.42,
+   "VatOnFees": 0,
+   "VatInFees": 21,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0.0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.45
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.94
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.99
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Business": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.35,
+   "LargeOrderFee": 0.45,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Overige categorieën",
+      "Kleding, schoenen en accessoires",
+      "Boeken en tijdschriften",
+      "Muziek",
+      "Films en dvd",
+      "Games en consoles",
+      "Speelgoed",
+      "Huis en meubels",
+      "Tuin",
+      "Klussen",
+      "Huishoudelijke apparaten",
+      "Computers en tablets",
+      "Telefoons",
+      "TV, audio en video",
+      "Foto en camera",
+      "Schoonheid en gezondheid",
+      "Baby",
+      "Sport",
+      "Auto- en motoronderdelen",
+      "Sieraden en horloges",
+      "Muziekinstrumenten",
+      "Verzamelen",
+      "Kunst en antiek",
+      "Munten",
+      "Postzegels",
+      "Zakelijk"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 2,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.35,
+   "VatOnFees": 21,
+   "VatInFees": 0,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.2
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.6
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.3
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Keywords": {
+   "Kleding, schoenen en accessoires": "handtas tas jurk broek jas sneakers",
+   "Boeken en tijdschriften": "boek kookboek roman",
+   "Muziek": "cd vinyl lp",
+   "Speelgoed": "lego pop puzzel",
+   "Verzamelen": "pokemon kaarten",
+   "Telefoons": "iphone samsung",
+   "Computers en tablets": "laptop ipad",
+   "Huis en meubels": "bank tafel stoel lamp servies",
+   "Sieraden en horloges": "ring ketting horloge"
+  }
+ },
+ {
+  "Country": "AT",
+  "Site": "eBay.at",
+  "Currency": "EUR",
+  "Culture": "de-AT",
+  "HelpPage": "https://www.ebay.at/help/selling/fees-credits-invoices/selling-fees?id=4809",
+  "Certainty": "Unsure",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.35,
+   "LargeOrderFee": 0.35,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Sonstiges",
+      "Sport",
+      "Möbel & Wohnen",
+      "Baby",
+      "Haustierbedarf",
+      "Bastel- & Künstlerbedarf",
+      "Büro & Schreibwaren",
+      "Business & Industrie",
+      "Feinschmecker",
+      "Reisen",
+      "Computer, Tablets & Netzwerk",
+      "Handys & Smartphones",
+      "Konsolen",
+      "TV, Video & Audio",
+      "Foto & Camcorder",
+      "Drucker & Scanner",
+      "Haushaltsgeräte",
+      "Technik-Zubehör",
+      "Computer, Tablets & Netzwerk > Zubehör",
+      "Handys & Smartphones > Zubehör",
+      "TV, Video & Audio > Zubehör",
+      "Foto & Camcorder > Zubehör",
+      "Garten & Terrasse",
+      "Heimwerker",
+      "Musikinstrumente",
+      "Kleidung & Accessoires",
+      "Bücher & Zeitschriften",
+      "Filme & Serien",
+      "Musik",
+      "PC- & Videospiele",
+      "Tickets",
+      "Auto & Motorrad: Teile",
+      "Spielzeug",
+      "Beauty & Gesundheit",
+      "Sammeln & Seltenes",
+      "Briefmarken",
+      "Antiquitäten & Kunst",
+      "Uhren & Schmuck",
+      "Uhren & Schmuck > Armband- & Taschenuhren",
+      "Modellbau",
+      "Trading Cards",
+      "Sammelkartenspiele",
+      "Münzen",
+      "Auto & Motorrad: Teile > Reifen & Felgen"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 1990
+      },
+      {
+       "Percent": 2,
+       "Over": 1990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.35,
+      "FreeListings": 150,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.42,
+   "VatOnFees": 0,
+   "VatInFees": 20,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0.0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.44
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.92
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.96
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Business": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.35,
+   "LargeOrderFee": 0.45,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Sonstiges",
+      "Sport",
+      "Möbel & Wohnen",
+      "Baby",
+      "Haustierbedarf",
+      "Bastel- & Künstlerbedarf",
+      "Büro & Schreibwaren",
+      "Business & Industrie",
+      "Feinschmecker",
+      "Reisen",
+      "Computer, Tablets & Netzwerk",
+      "Handys & Smartphones",
+      "Konsolen",
+      "TV, Video & Audio",
+      "Foto & Camcorder",
+      "Drucker & Scanner",
+      "Haushaltsgeräte",
+      "Technik-Zubehör",
+      "Computer, Tablets & Netzwerk > Zubehör",
+      "Handys & Smartphones > Zubehör",
+      "TV, Video & Audio > Zubehör",
+      "Foto & Camcorder > Zubehör",
+      "Garten & Terrasse",
+      "Heimwerker",
+      "Musikinstrumente",
+      "Kleidung & Accessoires",
+      "Bücher & Zeitschriften",
+      "Filme & Serien",
+      "Musik",
+      "PC- & Videospiele",
+      "Tickets",
+      "Auto & Motorrad: Teile",
+      "Spielzeug",
+      "Beauty & Gesundheit",
+      "Sammeln & Seltenes",
+      "Briefmarken",
+      "Antiquitäten & Kunst",
+      "Uhren & Schmuck",
+      "Uhren & Schmuck > Armband- & Taschenuhren",
+      "Modellbau",
+      "Trading Cards",
+      "Sammelkartenspiele",
+      "Münzen",
+      "Auto & Motorrad: Teile > Reifen & Felgen"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 2,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.35,
+   "VatOnFees": 20,
+   "VatInFees": 0,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.2
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.6
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.3
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Keywords": {
+   "Kleidung & Accessoires": "handtasche tasche kleid hose hemd jacke schuhe mode sneaker",
+   "Bücher & Zeitschriften": "buch kochbuch roman",
+   "Musik": "cd schallplatte vinyl",
+   "Filme & Serien": "dvd blu ray",
+   "Spielzeug": "lego puppe puzzle",
+   "Trading Cards": "pokemon karten",
+   "Sammelkartenspiele": "pokemon karten",
+   "Konsolen": "playstation xbox nintendo",
+   "Handys & Smartphones": "iphone samsung telefon",
+   "Computer, Tablets & Netzwerk": "laptop notebook ipad",
+   "Möbel & Wohnen": "sofa tisch stuhl lampe geschirr küche",
+   "Haushaltsgeräte": "kühlschrank waschmaschine staubsauger kaffeemaschine",
+   "Heimwerker": "bohrmaschine werkzeug säge",
+   "Uhren & Schmuck": "ring kette armband ohrringe",
+   "Uhren & Schmuck > Armband- & Taschenuhren": "uhr",
+   "Beauty & Gesundheit": "parfum kosmetik",
+   "Musikinstrumente": "gitarre klavier",
+   "Sport": "fahrrad",
+   "Haustierbedarf": "hund katze"
+  }
+ },
+ {
+  "Country": "PL",
+  "Site": "eBay.pl",
+  "Currency": "PLN",
+  "Culture": "pl-PL",
+  "HelpPage": "https://www.ebay.pl/help/selling/fees-credits-invoices/selling-fees?id=4809",
+  "Certainty": "Unsure",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 40,
+   "SmallOrderFee": 1.35,
+   "LargeOrderFee": 1.35,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Inne kategorie",
+      "Odzież, obuwie i dodatki",
+      "Książki i czasopisma",
+      "Muzyka",
+      "Filmy i DVD",
+      "Gry i konsole",
+      "Zabawki",
+      "Dom i meble",
+      "Ogród",
+      "Narzędzia",
+      "AGD",
+      "Komputery i tablety",
+      "Telefony",
+      "TV, audio i wideo",
+      "Fotografia",
+      "Zdrowie i uroda",
+      "Dziecko",
+      "Sport",
+      "Części samochodowe i motocyklowe",
+      "Biżuteria i zegarki",
+      "Instrumenty muzyczne",
+      "Kolekcje",
+      "Sztuka i antyki",
+      "Monety",
+      "Znaczki",
+      "Biznes i przemysł"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 9990
+      },
+      {
+       "Percent": 2,
+       "Over": 9990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 1.35,
+      "FreeListings": 150,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.42,
+   "VatOnFees": 0,
+   "VatInFees": 23,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0.0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.48
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.97
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 4.06
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Business": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 40,
+   "SmallOrderFee": 1.35,
+   "LargeOrderFee": 1.9,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Inne kategorie",
+      "Odzież, obuwie i dodatki",
+      "Książki i czasopisma",
+      "Muzyka",
+      "Filmy i DVD",
+      "Gry i konsole",
+      "Zabawki",
+      "Dom i meble",
+      "Ogród",
+      "Narzędzia",
+      "AGD",
+      "Komputery i tablety",
+      "Telefony",
+      "TV, audio i wideo",
+      "Fotografia",
+      "Zdrowie i uroda",
+      "Dziecko",
+      "Sport",
+      "Części samochodowe i motocyklowe",
+      "Biżuteria i zegarki",
+      "Instrumenty muzyczne",
+      "Kolekcje",
+      "Sztuka i antyki",
+      "Monety",
+      "Znaczki",
+      "Biznes i przemysł"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 4600
+      },
+      {
+       "Percent": 2,
+       "Over": 4600,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.35,
+   "VatOnFees": 23,
+   "VatInFees": 0,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.2
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.6
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.3
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Keywords": {
+   "Odzież, obuwie i dodatki": "torebka sukienka spodnie kurtka buty",
+   "Książki i czasopisma": "książka kucharska powieść",
+   "Muzyka": "cd winyl płyta",
+   "Zabawki": "lego lalka puzzle",
+   "Kolekcje": "karty pokemon",
+   "Telefony": "iphone samsung",
+   "Komputery i tablety": "laptop ipad",
+   "Dom i meble": "sofa stół krzesło lampa naczynia",
+   "Biżuteria i zegarki": "pierścionek naszyjnik zegarek"
+  }
+ },
+ {
+  "Country": "CH",
+  "Site": "eBay.ch",
+  "Currency": "CHF",
+  "Culture": "de-CH",
+  "HelpPage": "https://www.ebay.ch/help/selling/fees-credits-invoices/selling-fees?id=4809",
+  "Certainty": "Unsure",
+  "CheckedOn": "2026-12-26",
+  "Private": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.55,
+   "LargeOrderFee": 0.55,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Sonstiges",
+      "Sport",
+      "Möbel & Wohnen",
+      "Baby",
+      "Haustierbedarf",
+      "Bastel- & Künstlerbedarf",
+      "Büro & Schreibwaren",
+      "Business & Industrie",
+      "Feinschmecker",
+      "Reisen",
+      "Computer, Tablets & Netzwerk",
+      "Handys & Smartphones",
+      "Konsolen",
+      "TV, Video & Audio",
+      "Foto & Camcorder",
+      "Drucker & Scanner",
+      "Haushaltsgeräte",
+      "Technik-Zubehör",
+      "Computer, Tablets & Netzwerk > Zubehör",
+      "Handys & Smartphones > Zubehör",
+      "TV, Video & Audio > Zubehör",
+      "Foto & Camcorder > Zubehör",
+      "Garten & Terrasse",
+      "Heimwerker",
+      "Musikinstrumente",
+      "Kleidung & Accessoires",
+      "Bücher & Zeitschriften",
+      "Filme & Serien",
+      "Musik",
+      "PC- & Videospiele",
+      "Tickets",
+      "Auto & Motorrad: Teile",
+      "Spielzeug",
+      "Beauty & Gesundheit",
+      "Sammeln & Seltenes",
+      "Briefmarken",
+      "Antiquitäten & Kunst",
+      "Uhren & Schmuck",
+      "Uhren & Schmuck > Armband- & Taschenuhren",
+      "Modellbau",
+      "Trading Cards",
+      "Sammelkartenspiele",
+      "Münzen",
+      "Auto & Motorrad: Teile > Reifen & Felgen"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 1990
+      },
+      {
+       "Percent": 2,
+       "Over": 1990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0.55,
+      "FreeListings": 150,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.38,
+   "VatOnFees": 0,
+   "VatInFees": 8.1,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0.0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.3
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.73
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.57
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Business": {
+   "CheckedAt": "2026-12-26T00:00:00+00:00",
+   "ChangedAt": "2026-12-26T00:00:00+00:00",
+   "OrderThreshold": 10,
+   "SmallOrderFee": 0.55,
+   "LargeOrderFee": 0.65,
+   "InternationalPercent": 0,
+   "BelowStandardPercent": 6,
+   "Rules": [
+    {
+     "IsDefault": true,
+     "Categories": [
+      "Sonstiges",
+      "Sport",
+      "Möbel & Wohnen",
+      "Baby",
+      "Haustierbedarf",
+      "Bastel- & Künstlerbedarf",
+      "Büro & Schreibwaren",
+      "Business & Industrie",
+      "Feinschmecker",
+      "Reisen",
+      "Computer, Tablets & Netzwerk",
+      "Handys & Smartphones",
+      "Konsolen",
+      "TV, Video & Audio",
+      "Foto & Camcorder",
+      "Drucker & Scanner",
+      "Haushaltsgeräte",
+      "Technik-Zubehör",
+      "Computer, Tablets & Netzwerk > Zubehör",
+      "Handys & Smartphones > Zubehör",
+      "TV, Video & Audio > Zubehör",
+      "Foto & Camcorder > Zubehör",
+      "Garten & Terrasse",
+      "Heimwerker",
+      "Musikinstrumente",
+      "Kleidung & Accessoires",
+      "Bücher & Zeitschriften",
+      "Filme & Serien",
+      "Musik",
+      "PC- & Videospiele",
+      "Tickets",
+      "Auto & Motorrad: Teile",
+      "Spielzeug",
+      "Beauty & Gesundheit",
+      "Sammeln & Seltenes",
+      "Briefmarken",
+      "Antiquitäten & Kunst",
+      "Uhren & Schmuck",
+      "Uhren & Schmuck > Armband- & Taschenuhren",
+      "Modellbau",
+      "Trading Cards",
+      "Sammelkartenspiele",
+      "Münzen",
+      "Auto & Motorrad: Teile > Reifen & Felgen"
+     ],
+     "Exceptions": [],
+     "Portions": [
+      {
+       "Percent": 11,
+       "Over": 0,
+       "UpTo": 990
+      },
+      {
+       "Percent": 2,
+       "Over": 990,
+       "UpTo": null
+      }
+     ],
+     "Brackets": [],
+     "Insertion": {
+      "Amount": 0,
+      "FreeListings": 0,
+      "FreeFromPrice": null
+     }
+    }
+   ],
+   "RegulatoryPercent": 0.35,
+   "VatOnFees": 8.1,
+   "VatInFees": 0,
+   "International": [
+    {
+     "To": [
+      "EURO",
+      "SE"
+     ],
+     "Percent": 0
+    },
+    {
+     "To": [
+      "GB"
+     ],
+     "Percent": 1.2
+    },
+    {
+     "To": [
+      "EUROPE",
+      "US",
+      "CA"
+     ],
+     "Percent": 1.6
+    },
+    {
+     "To": [
+      "*"
+     ],
+     "Percent": 3.3
+    }
+   ],
+   "BuyerFee": null
+  },
+  "Keywords": {
+   "Kleidung & Accessoires": "handtasche tasche kleid hose hemd jacke schuhe mode sneaker",
+   "Bücher & Zeitschriften": "buch kochbuch roman",
+   "Musik": "cd schallplatte vinyl",
+   "Filme & Serien": "dvd blu ray",
+   "Spielzeug": "lego puppe puzzle",
+   "Trading Cards": "pokemon karten",
+   "Sammelkartenspiele": "pokemon karten",
+   "Konsolen": "playstation xbox nintendo",
+   "Handys & Smartphones": "iphone samsung telefon",
+   "Computer, Tablets & Netzwerk": "laptop notebook ipad",
+   "Möbel & Wohnen": "sofa tisch stuhl lampe geschirr küche",
+   "Haushaltsgeräte": "kühlschrank waschmaschine staubsauger kaffeemaschine",
+   "Heimwerker": "bohrmaschine werkzeug säge",
+   "Uhren & Schmuck": "ring kette armband ohrringe",
+   "Uhren & Schmuck > Armband- & Taschenuhren": "uhr",
+   "Beauty & Gesundheit": "parfum kosmetik",
+   "Musikinstrumente": "gitarre klavier",
+   "Sport": "fahrrad",
+   "Haustierbedarf": "hund katze"
+  }
+ }
+]

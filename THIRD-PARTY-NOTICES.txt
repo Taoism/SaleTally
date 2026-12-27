@@ -1,0 +1,14 @@
+SaleTally uses third-party software and data.
+
+Avalonia, Avalonia.Controls.WebView (https://avaloniaui.net/) - MIT License, Copyright (c) AvaloniaUI OÜ and contributors.
+SkiaSharp / HarfBuzzSharp - MIT License, Copyright (c) Microsoft Corporation / .NET Foundation.
+AngleSharp (https://anglesharp.github.io/) - MIT License, Copyright (c) AngleSharp and contributors.
+Inter font - SIL Open Font License 1.1, Copyright (c) The Inter Project Authors.
+.NET runtime - MIT License, Copyright (c) .NET Foundation and Contributors.
+vat-rates (https://github.com/ibericode/vat-rates) - MIT License, Copyright (c) ibericode. European VAT rates.
+
+Public data: Streamlined Sales Tax Governing Board (state rate and boundary files), California Department of Tax and
+Fee Administration (city and county rates), U.S. Census Bureau (2020 relationship files and population), Tax Foundation
+(state average rates), eBay (category names and published fees).
+
+SaleTally is not affiliated with, endorsed by or sponsored by eBay. eBay is a trademark of eBay Inc.

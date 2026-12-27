@@ -1,0 +1,210 @@
+{
+"AsOf": "July 1, 2026",
+"UsAverage": 7.53,
+"States": {
+"AL": {
+"State": 4.0,
+"AverageLocal": 5.46
+},
+"AK": {
+"State": 0.0,
+"AverageLocal": 1.82
+},
+"AZ": {
+"State": 5.6,
+"AverageLocal": 2.94
+},
+"AR": {
+"State": 6.5,
+"AverageLocal": 2.98
+},
+"CA": {
+"State": 7.25,
+"AverageLocal": 1.78
+},
+"CO": {
+"State": 2.9,
+"AverageLocal": 4.99
+},
+"CT": {
+"State": 6.35,
+"AverageLocal": 0.0
+},
+"DE": {
+"State": 0.0,
+"AverageLocal": 0.0
+},
+"FL": {
+"State": 6.0,
+"AverageLocal": 0.98
+},
+"GA": {
+"State": 4.0,
+"AverageLocal": 3.56
+},
+"HI": {
+"State": 4.0,
+"AverageLocal": 0.5
+},
+"ID": {
+"State": 6.0,
+"AverageLocal": 0.03
+},
+"IL": {
+"State": 6.25,
+"AverageLocal": 2.73
+},
+"IN": {
+"State": 7.0,
+"AverageLocal": 0.0
+},
+"IA": {
+"State": 6.0,
+"AverageLocal": 0.94
+},
+"KS": {
+"State": 6.5,
+"AverageLocal": 2.21
+},
+"KY": {
+"State": 6.0,
+"AverageLocal": 0.0
+},
+"LA": {
+"State": 5.0,
+"AverageLocal": 5.13
+},
+"ME": {
+"State": 5.5,
+"AverageLocal": 0.0
+},
+"MD": {
+"State": 6.0,
+"AverageLocal": 0.0
+},
+"MA": {
+"State": 6.25,
+"AverageLocal": 0.0
+},
+"MI": {
+"State": 6.0,
+"AverageLocal": 0.0
+},
+"MN": {
+"State": 6.875,
+"AverageLocal": 1.26
+},
+"MS": {
+"State": 7.0,
+"AverageLocal": 0.06
+},
+"MO": {
+"State": 4.225,
+"AverageLocal": 4.22
+},
+"MT": {
+"State": 0.0,
+"AverageLocal": 0.0
+},
+"NE": {
+"State": 5.5,
+"AverageLocal": 1.48
+},
+"NV": {
+"State": 6.85,
+"AverageLocal": 1.39
+},
+"NH": {
+"State": 0.0,
+"AverageLocal": 0.0
+},
+"NJ": {
+"State": 6.625,
+"AverageLocal": 0.0
+},
+"NM": {
+"State": 4.875,
+"AverageLocal": 2.8
+},
+"NY": {
+"State": 4.0,
+"AverageLocal": 4.54
+},
+"NC": {
+"State": 4.75,
+"AverageLocal": 2.35
+},
+"ND": {
+"State": 5.0,
+"AverageLocal": 2.09
+},
+"OH": {
+"State": 5.75,
+"AverageLocal": 1.54
+},
+"OK": {
+"State": 4.5,
+"AverageLocal": 4.56
+},
+"OR": {
+"State": 0.0,
+"AverageLocal": 0.0
+},
+"PA": {
+"State": 6.0,
+"AverageLocal": 0.34
+},
+"RI": {
+"State": 7.0,
+"AverageLocal": 0.0
+},
+"SC": {
+"State": 6.0,
+"AverageLocal": 1.49
+},
+"SD": {
+"State": 4.2,
+"AverageLocal": 1.91
+},
+"TN": {
+"State": 7.0,
+"AverageLocal": 2.61
+},
+"TX": {
+"State": 6.25,
+"AverageLocal": 1.95
+},
+"UT": {
+"State": 6.1,
+"AverageLocal": 1.32
+},
+"VT": {
+"State": 6.0,
+"AverageLocal": 0.43
+},
+"VA": {
+"State": 5.3,
+"AverageLocal": 0.47
+},
+"WA": {
+"State": 6.5,
+"AverageLocal": 3.07
+},
+"WV": {
+"State": 6.0,
+"AverageLocal": 0.6
+},
+"WI": {
+"State": 5.0,
+"AverageLocal": 0.72
+},
+"WY": {
+"State": 4.0,
+"AverageLocal": 1.39
+},
+"DC": {
+"State": 6.0,
+"AverageLocal": 0.0
+}
+}
+}
