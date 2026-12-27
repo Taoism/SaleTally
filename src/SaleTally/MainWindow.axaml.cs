@@ -57,16 +57,7 @@ public sealed partial class MainWindow : Window
         BelowStandard.IsVisible = _fees.BelowStandardPercent > 0;
         FreeListingsUsed.IsVisible = _fees.Rules.Any(r => r.Insertion is { Amount: > 0, FreeListings: > 0 });
 
-        if (settings is { WindowX: { } x, WindowY: { } y } && Screens.ScreenFromPoint(new PixelPoint(x + 100, y + 20)) is not null)
-        {
-            WindowStartupLocation = WindowStartupLocation.Manual;
-            Position = new PixelPoint(x, y);
-        }
-        else
-        {
-            WindowStartupLocation = WindowStartupLocation.CenterScreen;
-        }
-
+        RestorePlace();
         CountryBox.ItemsSource = Setup.CountryChoices(_world);
         SelectHome();
         ConnectInputs();
@@ -142,11 +133,45 @@ public sealed partial class MainWindow : Window
             _categories = categories;
     });
 
+    /// <summary>Opens where the window was closed, as big as it was, unless that screen is gone.</summary>
+    private void RestorePlace()
+    {
+        var screen = _settings is { WindowX: { } x, WindowY: { } y } ? Screens.ScreenFromPoint(new PixelPoint(x + 100, y + 20)) : null;
+        var area = (screen ?? Screens.Primary)?.WorkingArea.Size.ToSize((screen ?? Screens.Primary)!.Scaling);
+        if (_settings is { WindowWidth: { } width, WindowHeight: { } height })
+        {
+            // never bigger than the screen, which may be a smaller one than last time
+            Width = Math.Clamp(width, MinWidth, Math.Max(MinWidth, area?.Width ?? width));
+            Height = Math.Clamp(height, MinHeight, Math.Max(MinHeight, area?.Height ?? height));
+        }
+        if (screen is null)
+        {
+            WindowStartupLocation = WindowStartupLocation.CenterScreen;
+        }
+        else
+        {
+            WindowStartupLocation = WindowStartupLocation.Manual;
+            Position = new PixelPoint(_settings.WindowX!.Value, _settings.WindowY!.Value);
+        }
+        if (_settings.Maximized)
+            WindowState = WindowState.Maximized;
+    }
+
+    /// <summary>A maximized or minimized window keeps the size and place it had before.</summary>
+    public void RememberPlace()
+    {
+        if (WindowState != WindowState.Minimized)
+            _settings.Maximized = WindowState == WindowState.Maximized;
+        if (WindowState != WindowState.Normal)
+            return;
+        (_settings.WindowX, _settings.WindowY) = (Position.X, Position.Y);
+        (_settings.WindowWidth, _settings.WindowHeight) = (ClientSize.Width, ClientSize.Height);
+    }
+
     private void SaveOnClose()
     {
         _closing.Cancel();
-        if (WindowState == WindowState.Normal)
-            (_settings.WindowX, _settings.WindowY) = (Position.X, Position.Y);
+        RememberPlace();
         _settings.Save();
     }
 

@@ -27,6 +27,9 @@ public sealed class AppSettings
     public DateTimeOffset VatChecked { get; set; }
     public int? WindowX { get; set; }
     public int? WindowY { get; set; }
+    public double? WindowWidth { get; set; }
+    public double? WindowHeight { get; set; }
+    public bool Maximized { get; set; }
 
     /// <summary>Where settings and updated data live; SALETALLY_DATA points tests somewhere else.</summary>
     public static string Folder { get; } = Environment.GetEnvironmentVariable("SALETALLY_DATA") is { Length: > 0 } custom

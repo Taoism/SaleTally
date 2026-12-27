@@ -23,7 +23,7 @@ public sealed class App : Application
     {
         if (Current?.ApplicationLifetime is not IClassicDesktopStyleApplicationLifetime desktop)
             return;
-        (settings.WindowX, settings.WindowY) = (old.Position.X, old.Position.Y);
+        old.RememberPlace();
         desktop.MainWindow = new MainWindow(settings);
         desktop.MainWindow.Show();
         old.Close();

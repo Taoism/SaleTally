@@ -3,7 +3,7 @@
         xmlns:core="using:SaleTally.Core"
         x:Class="SaleTally.MainWindow"
         Title="SaleTally" Icon="avares://SaleTally/Assets/saletally.ico"
-        Width="1060" Height="800" MinWidth="820" MinHeight="560">
+        Width="1060" Height="800" MinWidth="640" MinHeight="420">
   <DockPanel Margin="22,16,22,18">
 
     <Grid DockPanel.Dock="Top" ColumnDefinitions="Auto,*,Auto,Auto" Margin="0,0,0,14">
